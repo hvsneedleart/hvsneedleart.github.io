@@ -9,6 +9,8 @@
 
   let DB = null;               // {categories, collections, products}
   let IMGN = {};               // product id -> local image count
+  // customer reviews (Google Sheet + Apps Script web app; only approved ones are served)
+  const REV = { api: "", list: [], loaded: false };
   const state = {
     cart: load("hvs_cart", []),   // [{pid, vid, qty, note}]
     fav: load("hvs_fav", []),     // [pid]
@@ -102,6 +104,7 @@
       <a class="c-body" href="#/u/${p.slug}">
         <div class="c-name">${esc(p.name)}</div>
         ${opts}
+        ${ratingLine(p.id, true)}
         <div class="c-price">${priceHtml(p)}</div>
       </a>
     </article>`;
@@ -208,8 +211,126 @@
     <section class="sec wrap">
       <div class="sec-head"><div><h2>Nakışlı Giyim</h2><p>Sweatshirt ve tişörtler, bedeninize göre</p></div><a class="link-all" href="#/k/sweatshirt">Tümünü gör</a></div>
       <div class="grid">${giyim.map(card).join("")}</div>
-    </section>`;
+    </section>
+    <section class="sec wrap" id="homeReviews"></section>`;
     heroInit();
+    renderHomeReviews();
+  }
+
+  /* ---------- reviews ---------- */
+  const STAR = `<svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg>`;
+  const stars = (v, cls = "") => `<span class="stars ${cls}" style="--v:${(v / 5 * 100).toFixed(1)}%" aria-label="5 üzerinden ${v.toFixed(1).replace(".", ",")}"><span class="s-bg">${STAR.repeat(5)}</span><span class="s-fg">${STAR.repeat(5)}</span></span>`;
+  const revFor = pid => REV.list.filter(r => r.pid === pid);
+  function avg(list) { return list.length ? list.reduce((a, r) => a + r.puan, 0) / list.length : 0; }
+  function ratingLine(pid, small) {
+    const l = revFor(pid); if (!l.length) return "";
+    const a = avg(l);
+    return `<div class="rating ${small ? "sm" : ""}">${stars(a)}<b>${a.toFixed(1).replace(".", ",")}</b><span>(${l.length})</span></div>`;
+  }
+  const trDate = s => { if (!s) return ""; const [y, m, d] = s.split("-"); return `${+d} ${["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"][+m - 1]} ${y}`; };
+  function reviewItem(r, withProduct) {
+    const p = withProduct ? byId(r.pid) : null;
+    return `<article class="review">
+      <div class="r-head">${stars(r.puan, "sm")}<b class="r-name">${esc(r.ad)}</b><span class="r-date">${trDate(r.tarih)}</span></div>
+      <p class="r-text">${esc(r.yorum)}</p>
+      ${p ? `<a class="r-prod" href="#/u/${p.slug}"><img src="${imgs(p, true)[0]}" alt="">${esc(p.short || p.name)}</a>` : ""}
+      ${r.yanit ? `<div class="r-reply"><b>HV's Needle Art</b><p>${esc(r.yanit)}</p></div>` : ""}
+    </article>`;
+  }
+  async function loadReviews() {
+    try {
+      const cfg = await fetch("data/config.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({}));
+      REV.api = cfg.reviews_api || "";
+      if (["localhost", "127.0.0.1"].includes(location.hostname) && localStorage.getItem("hvs_reviews_api")) REV.api = localStorage.getItem("hvs_reviews_api");
+      if (!REV.api) return;
+      const ck = sessionStorage.getItem("hvs_rev");
+      if (ck) { const c = JSON.parse(ck); if (c.api === REV.api && Date.now() - c.t < 180000) { REV.list = c.list; REV.loaded = true; return; } }
+      const j = await fetch(REV.api).then(r => r.json());
+      if (j && j.ok) {
+        REV.list = (j.yorumlar || []).filter(r => r && r.pid && r.puan);
+        REV.loaded = true;
+        sessionStorage.setItem("hvs_rev", JSON.stringify({ api: REV.api, t: Date.now(), list: REV.list }));
+      }
+    } catch { /* reviews are optional; the shop works without them */ }
+  }
+  // reviews load after the page is drawn: patch them in without resetting the shopper's choices
+  function refreshReviewsUI() {
+    if (!REV.api) return;
+    renderHomeReviews();
+    $$(".card").forEach(c => {
+      const pid = $("[data-fav]", c)?.dataset.fav; const body = $(".c-body", c);
+      if (pid && body && !$(".rating", body)) body.querySelector(".c-price").insertAdjacentHTML("beforebegin", ratingLine(pid, true));
+    });
+    const slug = (location.hash.match(/^#\/u\/([^?]+)/) || [])[1];
+    const p = slug && bySlug(decodeURIComponent(slug));
+    if (p && $("#yorumlar")) {
+      reviewSection(p);
+      const h1 = $(".info h1");
+      if (h1 && !$(".rating-link") && revFor(p.id).length) h1.insertAdjacentHTML("afterend", `<a href="#yorumlar" class="rating-link">${ratingLine(p.id)}</a>`);
+    }
+  }
+  function renderHomeReviews() {
+    const box = $("#homeReviews"); if (!box) return;
+    const list = REV.list.filter(r => byId(r.pid)).slice(0, 8);
+    if (!list.length) { box.innerHTML = ""; return; }
+    box.innerHTML = `<div class="sec-head"><div><h2>Müşterilerimiz ne diyor?</h2><p>${stars(avg(REV.list))} &nbsp;${avg(REV.list).toFixed(1).replace(".", ",")} / 5 · ${REV.list.length} değerlendirme</p></div></div>
+      <div class="rev-rail">${list.map(r => reviewItem(r, true)).join("")}</div>`;
+  }
+  function reviewSection(p) {
+    const box = $("#yorumlar"); if (!box) return;
+    if (!REV.api) { box.innerHTML = ""; return; }
+    const l = revFor(p.id), a = avg(l);
+    const dist = [5, 4, 3, 2, 1].map(s => [s, l.filter(r => r.puan === s).length]);
+    box.innerHTML = `<div class="sec-head"><div><h2>Değerlendirmeler</h2><p>${l.length ? `${l.length} değerlendirme` : "Bu ürünü ilk siz değerlendirin"}</p></div></div>
+      <div class="rev-layout">
+        <aside class="rev-sum">
+          ${l.length ? `<div class="rev-avg"><b>${a.toFixed(1).replace(".", ",")}</b>${stars(a, "lg")}<span>${l.length} değerlendirme</span></div>
+          <div class="rev-dist">${dist.map(([s, n]) => `<div><span>${s}</span>${STAR}<i><em style="width:${l.length ? n / l.length * 100 : 0}%"></em></i><span>${n}</span></div>`).join("")}</div>` :
+          `<p class="rev-empty">Henüz yorum yok. Ürünü aldıysanız deneyiminizi paylaşın; diğer müşterilere çok yardımcı olur.</p>`}
+          <button class="btn block" id="revOpen">Yorum yaz</button>
+        </aside>
+        <div>
+          <form class="rev-form" id="revForm" hidden novalidate>
+            <h3>Yorumunuzu yazın</h3>
+            <div class="rf-stars" role="radiogroup" aria-label="Puanınız">${[1, 2, 3, 4, 5].map(s => `<button type="button" role="radio" aria-checked="false" data-s="${s}" aria-label="${s} yıldız">${STAR}</button>`).join("")}<span id="rfLbl">Puan verin</span></div>
+            <label>Adınız<input id="rfName" maxlength="60" autocomplete="name" placeholder="Örn. Ayşe K."></label>
+            <label>Yorumunuz<textarea id="rfText" maxlength="1500" placeholder="Ürün, nakış kalitesi, paketleme, iletişim… Deneyiminizi anlatın."></textarea></label>
+            <label class="hp" aria-hidden="true">Web sitesi<input id="rfWeb" tabindex="-1" autocomplete="off"></label>
+            <small>Yorumunuz kontrol edildikten sonra yayınlanır. Adınız yorumla birlikte görünür; telefon, adres gibi bilgiler yazmayın.</small>
+            <div class="rf-actions"><button type="submit" class="btn primary" id="rfSend">Gönder</button><button type="button" class="btn ghost" id="rfCancel">Vazgeç</button></div>
+            <div class="rf-msg" id="rfMsg" role="status"></div>
+          </form>
+          <div class="rev-list">${l.map(r => reviewItem(r)).join("")}</div>
+        </div>
+      </div>`;
+    const form = $("#revForm"); let puan = 0;
+    const lbl = ["", "Çok kötü", "Kötü", "Orta", "İyi", "Çok iyi"];
+    const paint = n => $$(".rf-stars button", form).forEach(b => { const on = +b.dataset.s <= n; b.classList.toggle("on", on); b.setAttribute("aria-checked", String(+b.dataset.s === puan)); });
+    $$(".rf-stars button", form).forEach(b => {
+      b.onclick = () => { puan = +b.dataset.s; $("#rfLbl").textContent = lbl[puan]; paint(puan); };
+      b.onmouseenter = () => paint(+b.dataset.s);
+      b.onmouseleave = () => paint(puan);
+    });
+    $("#revOpen").onclick = () => { form.hidden = false; $("#revOpen").hidden = true; form.scrollIntoView({ behavior: "smooth", block: "center" }); };
+    $("#rfCancel").onclick = () => { form.hidden = true; $("#revOpen").hidden = false; };
+    form.onsubmit = async e => {
+      e.preventDefault();
+      const msg = $("#rfMsg"), ad = $("#rfName").value.trim(), yorum = $("#rfText").value.trim();
+      msg.className = "rf-msg err";
+      if (!puan) return msg.textContent = "Lütfen yıldızlara dokunarak puan verin.";
+      if (ad.length < 2) return msg.textContent = "Lütfen adınızı yazın.";
+      if (yorum.length < 5) return msg.textContent = "Yorumunuz biraz kısa, birkaç kelime daha yazar mısınız?";
+      const btn = $("#rfSend"); btn.disabled = true; btn.textContent = "Gönderiliyor…"; msg.textContent = "";
+      try {
+        const j = await fetch(REV.api, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ pid: p.id, urun: p.name, ad, puan, yorum, web: $("#rfWeb").value }) }).then(r => r.json());
+        if (!j.ok) throw new Error(j.hata || "Gönderilemedi");
+        form.innerHTML = `<div class="rf-done">${STAR}<h3>Teşekkür ederiz!</h3><p>Yorumunuz bize ulaştı. Kontrol edildikten sonra bu sayfada yayınlanacak.</p></div>`;
+      } catch (err) {
+        msg.textContent = (err && err.message && err.message !== "Failed to fetch") ? err.message : "Bağlantı sorunu, lütfen tekrar deneyin.";
+        btn.disabled = false; btn.textContent = "Gönder";
+      }
+    };
   }
 
   let heroTimer;
@@ -325,7 +446,7 @@
             <span class="counter" id="counter"></span></div>
         </div>
         <div class="info">
-          <div>${p.is_new ? `<span class="tag new" style="display:inline-block;margin-bottom:10px">Yeni</span>` : ""}<h1>${esc(p.name)}</h1></div>
+          <div>${p.is_new ? `<span class="tag new" style="display:inline-block;margin-bottom:10px">Yeni</span>` : ""}<h1>${esc(p.name)}</h1>${revFor(p.id).length ? `<a href="#yorumlar" class="rating-link">${ratingLine(p.id)}</a>` : ""}</div>
           <div class="p-price" id="pprice">${priceHtml(p)}</div>
           <div class="ship-note"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>Ücretsiz kargo · En fazla 14 günde kargoda</div>
           ${p.variants.length ? `
@@ -355,6 +476,7 @@
           </div>
         </div>
       </div>
+      <section class="sec" id="yorumlar"></section>
       <section class="sec"><div class="sec-head"><h2>Bunları da beğenebilirsiniz</h2></div>${rail(related2)}</section>
     </div>
     <div class="mobile-buy"><span class="mp" id="mprice">${tl(p.price)}</span><button class="btn primary" id="addCart2">Sepete ekle</button></div>`;
@@ -419,6 +541,7 @@
     const avail = $$("#sizeOpts button:not([disabled])");
     if (sizes.length === 1 && avail.length === 1) avail[0].click();
     renderColors();
+    reviewSection(p);
 
     const qty = $("#qty");
     $("#qm").onclick = () => qty.value = Math.max(1, (+qty.value || 1) - 1);
@@ -567,6 +690,8 @@
   document.addEventListener("click", e => {
     const f = e.target.closest("[data-fav]");
     if (f) { e.preventDefault(); toggleFav(f.dataset.fav); return; }
+    const rl = e.target.closest(".rating-link");
+    if (rl) { e.preventDefault(); $("#yorumlar")?.scrollIntoView({ behavior: "smooth" }); return; }
     const rb = e.target.closest(".rail-btn");
     if (rb) { const r = rb.parentElement.querySelector(".rail"); r.scrollBy({ left: (rb.classList.contains("next") ? 1 : -1) * r.clientWidth * .9, behavior: "smooth" }); }
   });
@@ -583,6 +708,10 @@
   $("#year").textContent = new Date().getFullYear();
 
   Promise.all([fetch("data/products.json").then(r => r.json()), fetch("data/images.json").then(r => r.json()).catch(() => ({}))])
-    .then(([db, im]) => { DB = db; IMGN = im; buildNav(); badges(); route(); })
+    .then(([db, im]) => {
+      DB = db; IMGN = im; buildNav(); badges(); route();
+      // reviews arrive after the shop is already usable; patch them into the page once they do
+      loadReviews().then(refreshReviewsUI);
+    })
     .catch(() => { app.innerHTML = `<div class="empty"><h2>Ürünler yüklenemedi</h2><p>Sayfayı yenileyin ya da <a href="https://www.shopier.com/hvsneedleart">Shopier mağazamıza</a> gidin.</p></div>`; });
 })();
