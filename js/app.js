@@ -707,7 +707,7 @@
   $("#searchForm").onsubmit = e => { e.preventDefault(); const q = $("#searchInput").value.trim(); if (q) { location.hash = `#/k/ara?q=${encodeURIComponent(q)}`; $("#searchInput").blur(); } };
   $("#year").textContent = new Date().getFullYear();
 
-  Promise.all([fetch("data/products.json").then(r => r.json()), fetch("data/images.json").then(r => r.json()).catch(() => ({}))])
+  Promise.all([fetch("data/products.json", { cache: "no-cache" }).then(r => r.json()), fetch("data/images.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({}))])
     .then(([db, im]) => {
       DB = db; IMGN = im; buildNav(); badges(); route();
       // reviews arrive after the shop is already usable; patch them into the page once they do
