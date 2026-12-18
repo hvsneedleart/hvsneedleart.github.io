@@ -120,13 +120,11 @@
   const NAV = () => [
     { href: "#/k/yilbasi", label: "Yılbaşı", hot: true },
     { href: "#/k/tablo", label: "Nakış Tablolar" },
-    { href: "#/k/sweatshirt", label: "Sweatshirt" },
-    { href: "#/k/tisort", label: "Tişört" },
     { href: "#/k/bebek", label: "Bebek" },
     { href: "#/k/kisiye-ozel", label: "Kişiye Özel" },
     { href: "#/k/tum", label: "Tüm Ürünler" },
   ];
-  const navImg = { yilbasi: "yilbasi", tablo: "tablo", sweatshirt: "sweatshirt", tisort: "tisort", bebek: "bebek", "kisiye-ozel": "aile", tum: "kediler" };
+  const navImg = { yilbasi: "yilbasi", tablo: "tablo", bebek: "bebek", "kisiye-ozel": "aile", tum: "kediler" };
   function buildNav() {
     $("#mainnav").innerHTML = NAV().map(n => `<a href="${n.href}" class="${n.hot ? "hot" : ""}">${n.label}</a>`).join("");
     $("#drawerNav").innerHTML = NAV().map(n => {
@@ -151,14 +149,13 @@
     const P = DB.products;
     const yilbasi = P.filter(p => p.collections.includes("yilbasi"));
     const tablo = P.filter(p => p.category === "tablo" && !p.collections.includes("yilbasi"));
-    const giyim = P.filter(p => p.category === "sweatshirt" || p.category === "tisort");
     const slides = [
       { cls: "dark", img: "yilbasi", eyebrow: "Yeni koleksiyon", title: "Yılbaşı<br><i>Koleksiyonu</i>", text: "Hello 2027! Geyik, penguen ve elf; ışıklara dolanmış kara kedi, kırmızı arabalı Snoopy, ağaç süsleyen kediler. Yılbaşına yetişmesi için erken sipariş verin.", href: "#/k/yilbasi", cta: "Koleksiyonu keşfet" },
       { cls: "cream", img: "aile", eyebrow: "Kişiye özel", title: "Ailenizin<br><i>portresi</i>", text: "Fotoğrafınızdan çizilir, en az 8 iplik rengiyle katman katman işlenir. Doğum günü, yıl dönümü, ilk yaş için.", href: "#/u/aile-portresi-nakis-cerceve", cta: "Hemen incele" },
-      { cls: "ink", img: "sweatshirt", eyebrow: "Giyim", title: "Nakışlı<br><i>sweatshirt</i>", text: "Mor sweatshirt üzerine renk renk iplikle işlenen tasarımlar. Yazıyı, rengi, deseni siz seçin.", href: "#/k/sweatshirt", cta: "Sweatshirtler" },
+      { cls: "ink", img: "bebek", eyebrow: "Nakış kasnak", title: "İsimli<br><i>kasnaklar</i>", text: "Bebek odası için isim ve doğum tarihli nakış kasnaklar. Yazıyı, rengi, deseni siz seçin.", href: "#/k/bebek", cta: "Kasnaklar" },
       { cls: "cream", img: "ataturk", eyebrow: "Nakış tablo", title: "Atatürk<br><i>portresi</i>", text: "Siyah-altın eskitme çerçevede, ilmek ilmek işlenmiş portre. 13x18 ve 15x21 cm.", href: "#/u/ataturk-portresi-nakis-tablo", cta: "Hemen incele" },
     ];
-    const rounds = [["yilbasi", "Yılbaşı", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Aile Portresi", "aile"], ["sweatshirt", "Sweatshirt", "sweatshirt"], ["tisort", "Tişört", "tisort"], ["bebek", "Bebek", "bebek"]];
+    const rounds = [["yilbasi", "Yılbaşı", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Aile Portresi", "aile"], ["bebek", "Bebek", "bebek"]];
     app.innerHTML = `
     <section class="hero" aria-roledescription="carousel">
       <div class="hero-track">${slides.map(s => `
@@ -183,7 +180,7 @@
     <section class="sec wrap">
       <div class="tiles">
         <a class="tile" href="#/k/tablo"><img src="img/h/kitap_tablo.webp" alt="" loading="lazy"><div class="t-cap"><h3>Nakış Tablolar</h3><span>Keşfet</span></div></a>
-        <a class="tile" href="#/k/tisort"><img src="img/h/tisort.webp" alt="" loading="lazy"><div class="t-cap"><h3>Tişört</h3><span>Keşfet</span></div></a>
+        <a class="tile" href="#/k/kisiye-ozel"><img src="img/h/aile.webp" alt="" loading="lazy"><div class="t-cap"><h3>Kişiye Özel</h3><span>Keşfet</span></div></a>
         <a class="tile" href="#/k/bebek"><img src="img/h/bebek.webp" alt="" loading="lazy"><div class="t-cap"><h3>Bebek</h3><span>Keşfet</span></div></a>
       </div>
     </section>
@@ -199,7 +196,7 @@
         <span class="eyebrow" style="color:var(--bordo)">Size özel işlenir</span>
         <h2>Nasıl sipariş<br>verilir?</h2>
         <ol>
-          <li><span><b>Ürünü ve seçeneği seçin.</b> Beden ya da çerçeve ölçüsü ve rengi.</span></li>
+          <li><span><b>Ürünü ve seçeneği seçin.</b> Çerçeve ölçüsü ve rengi.</span></li>
           <li><span><b>İsteğinizi yazın.</b> İsim, tarih, iplik rengi numarası (49 renk), desen değişikliği. Değişiklik yoksa “Aynısı olsun”.</span></li>
           <li><span><b>Önizlemeyi onaylayın.</b> İşlemeye başlamadan önce dijital önizlemeyi size gönderiyoruz.</span></li>
           <li><span><b>Kargoya verilir.</b> Onaydan sonra en fazla 14 günde işlenip ücretsiz kargoyla gönderilir.</span></li>
@@ -208,10 +205,6 @@
       </div>
     </section>
 
-    <section class="sec wrap">
-      <div class="sec-head"><div><h2>Nakışlı Giyim</h2><p>Sweatshirt ve tişörtler, bedeninize göre</p></div><a class="link-all" href="#/k/sweatshirt">Tümünü gör</a></div>
-      <div class="grid">${giyim.map(card).join("")}</div>
-    </section>
     <section class="sec wrap" id="homeReviews"></section>`;
     heroInit();
     renderHomeReviews();
@@ -387,7 +380,7 @@
         <aside class="filters" id="filters">
           <div class="f-close" style="display:none;justify-content:space-between;align-items:center;margin-bottom:8px"><b style="font-size:18px">Filtrele</b><button class="icon-btn" id="fClose" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
           ${cats.length > 1 ? fGroup("Kategori", cats.map(c => `<label><input type="checkbox" data-f="cat" value="${c}" ${sel.cat.includes(c) ? "checked" : ""}>${catName(c)}<span class="n">${base.filter(p => p.category === c).length}</span></label>`).join("")) : ""}
-          ${allSizes.length ? fGroup("Beden / Ölçü", allSizes.map(s => `<label><input type="checkbox" data-f="size" value="${esc(s)}" ${sel.size.includes(s) ? "checked" : ""}>${esc(s)}</label>`).join("")) : ""}
+          ${allSizes.length ? fGroup("Ölçü", allSizes.map(s => `<label><input type="checkbox" data-f="size" value="${esc(s)}" ${sel.size.includes(s) ? "checked" : ""}>${esc(s)}</label>`).join("")) : ""}
           ${priceSteps.length ? fGroup("Fiyat", `<label><input type="radio" name="max" data-f="max" value="" ${sel.max == null ? "checked" : ""}>Tümü</label>` + priceSteps.map(v => `<label><input type="radio" name="max" data-f="max" value="${v}" ${sel.max === v ? "checked" : ""}>${tl(v)} ve altı</label>`).join("")) : ""}
           ${fGroup("Stok", `<label><input type="checkbox" data-f="stok" value="1" ${sel.stok ? "checked" : ""}>Yalnız stoktakiler</label>`)}
           <button class="btn block f-close" id="fApply" style="display:none;margin-top:16px">${list.length} ürünü göster</button>
@@ -415,7 +408,7 @@
   }
 
   function categoriesPage() {
-    const items = [["yilbasi", "Yılbaşı Koleksiyonu", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Kişiye Özel Portreler", "aile"], ["sweatshirt", "Sweatshirt", "sweatshirt"], ["tisort", "Tişört", "tisort"], ["bebek", "Bebek", "bebek"], ["tum", "Tüm Ürünler", "kediler"], ["yeni", "Yeni Gelenler", "snoopy"]];
+    const items = [["yilbasi", "Yılbaşı Koleksiyonu", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Kişiye Özel Portreler", "aile"], ["bebek", "Bebek", "bebek"], ["tum", "Tüm Ürünler", "kediler"], ["yeni", "Yeni Gelenler", "snoopy"]];
     app.innerHTML = `<div class="wrap"><nav class="crumbs"><a href="#/">Anasayfa</a> / <span>Kategoriler</span></nav>
       <div class="list-head"><h1>Kategoriler</h1></div>
       <div class="cat-index">${items.map(([k, l, im]) => `<a class="tile" href="#/k/${k}" style="aspect-ratio:1"><img src="img/h/${im}_s.webp" alt="" loading="lazy"><div class="t-cap"><h3>${l}</h3></div></a>`).join("")}</div></div>`;
@@ -588,7 +581,7 @@
     const lines = state.cart.map((l, i) => ({ ...l, i, p: byId(l.pid) })).filter(l => l.p);
     if (lines.length !== state.cart.length) { state.cart = lines.map(({ pid, vid, qty, note }) => ({ pid, vid, qty, note })); save(); }
     if (!lines.length) {
-      app.innerHTML = `<div class="wrap"><div class="empty"><h2>Sepetiniz boş</h2><p>Nakış tablolarımıza ve nakışlı giyim ürünlerimize göz atın.</p><a class="btn" href="#/k/tum">Alışverişe başla</a></div></div>`;
+      app.innerHTML = `<div class="wrap"><div class="empty"><h2>Sepetiniz boş</h2><p>Nakış tablolarımıza ve kasnaklarımıza göz atın.</p><a class="btn" href="#/k/tum">Alışverişe başla</a></div></div>`;
       return;
     }
     const total = lines.reduce((a, l) => { const v = variant(l.p, l.vid); return a + (v ? v.price : l.p.price) * l.qty; }, 0);
@@ -616,7 +609,7 @@
       ${lines.length === 1 ? `<button class="btn primary block" data-pay="${lines[0].i}" style="margin-top:14px">Güvenli ödemeye geç</button>` : ""}
       <div class="steps"><b>Ödeme nasıl yapılır?</b><ol>
         <li>${lines.length === 1 ? "“Güvenli ödemeye geç”e" : "Her ürünün altındaki “Shopier'de öde” düğmesine"} basın; ürün Shopier'de açılır${lines.some(l => l.note) ? " ve notunuz kopyalanır" : ""}.</li>
-        <li>Shopier'de sepetinizdeki seçeneği (beden / çerçeve) seçin${lines.some(l => l.note) ? ", notu “sipariş notu”na yapıştırın" : ""}.</li>
+        <li>Shopier'de sepetinizdeki seçeneği (ölçü / çerçeve) seçin${lines.some(l => l.note) ? ", notu “sipariş notu”na yapıştırın" : ""}.</li>
         <li>Kartınızla güvenle ödeyin. Siparişinizden sonra önizleme için size ulaşıyoruz.</li></ol>
         ${lines.length > 1 ? `<p style="margin:8px 0 0">Ödemeler Shopier'de ürün ürün alınır.</p>` : ""}</div>
       <a class="btn ghost block" href="${IG_DM}" target="_blank" rel="noopener" style="margin-top:12px">Sorunuz mu var? Bize yazın</a>
@@ -634,12 +627,12 @@
   }
 
   const PAGES = {
-    hakkinda: ["Hakkımızda", `<p class="lead">HV's Needle Art'ta her ürün siparişinize özel, ilmek ilmek işlenir. Çerçeveli nakış tablolar, nakışlı sweatshirt ve tişörtler, bebek odası için isimli kasnaklar…</p>
+    hakkinda: ["Hakkımızda", `<p class="lead">HV's Needle Art'ta her ürün siparişinize özel, ilmek ilmek işlenir. Çerçeveli nakış tablolar, kişiye özel portreler, bebek odası için isimli kasnaklar…</p>
       <p>Tasarımı sizinle birlikte belirliyoruz: isim, tarih, kısa bir söz, iplik rengi ya da bambaşka bir çizim. İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunuyor, onayınızdan sonra ürününüzü işleyip özenle paketliyoruz.</p>
       <p>Her ilmek bir hikâye. Sizin hikâyenizi işlemek için buradayız.</p>
       <p><a class="btn" href="https://www.instagram.com/hvsneedleart/" target="_blank" rel="noopener">Instagram'da bizi takip edin</a></p>`],
     siparis: ["Nasıl sipariş verilir?", `<ol>
-      <li><b>Ürünü seçin.</b> Giyimde bedeninizi, tablolarda çerçeve ölçüsünü ve rengini seçin.</li>
+      <li><b>Ürünü seçin.</b> Tablolarda çerçeve ölçüsünü ve rengini seçin.</li>
       <li><b>Kişiselleştirme notunuzu yazın.</b> İsim, tarih, yazı, iplik rengi numarası (49 renk), desen değişikliği. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>
       <li><b>Güvenli ödemeye geçin.</b> Ödeme Shopier'in güvenli ödeme sayfasında alınır. Notunuz otomatik kopyalanır; Shopier'deki “sipariş notu” alanına yapıştırın.</li>
       <li><b>Önizlemeyi onaylayın.</b> İşlemeye başlamadan önce dijital önizlemeyi size gönderiyoruz. Aile portresi gibi ürünlerde fotoğrafınızı bu aşamada alıyoruz.</li>
@@ -654,7 +647,6 @@
       <details><summary>İşlemeden önce nasıl görüneceğini görebilir miyim?</summary><p>Evet. Her siparişte işlemeye başlamadan önce dijital önizlemeyi onayınıza sunuyoruz.</p></details>
       <details><summary>Ödeme nasıl yapılıyor, güvenli mi?</summary><p>Ödemeler Shopier'in güvenli ödeme altyapısıyla alınır; kredi ve banka kartı, taksit seçenekleri vardır. Kart bilgileriniz bu sitede tutulmaz.</p></details>
       <details><summary>İade var mı?</summary><p>Kişiye özel ürünler olduğu için iade alınmaz. Bu yüzden önizlemeyi onayınıza sunuyoruz.</p></details>
-      <details><summary>Tişört ve sweatshirtleri nasıl yıkamalıyım?</summary><p>Ters çevirip 30 derecede yıkayın, çamaşır suyu kullanmayın. Nakışın üzerini değil, tersini ütüleyin.</p></details>
     </div>`],
   };
   function page(id) {
@@ -670,7 +662,7 @@
     const h = location.hash || "#/";
     const [path, query] = h.slice(1).split("?");
     const parts = path.split("/").filter(Boolean);
-    document.title = "HV's Needle Art | Kişiye Özel Nakış Tablolar, Sweatshirt ve Tişört";
+    document.title = "HV's Needle Art | Kişiye Özel Nakış Tablolar ve Kasnaklar";
     clearInterval(heroTimer);
     $("#drawer").classList.remove("open");
     $("#header").classList.remove("searching");
