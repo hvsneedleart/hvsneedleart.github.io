@@ -288,6 +288,7 @@ main{min-height:60vh;outline:0}
 .footer a:hover{color:#fff;text-decoration:underline}
 .footer-bottom{max-width:var(--wrap);margin:0 auto;padding:18px var(--pad) 26px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#b9aaa2}
 .footer-bottom b{color:#fff}
+.footer-bottom a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .tabbar{display:none}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:13px 20px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:120;max-width:92vw;display:flex;gap:14px;align-items:center}
 .toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}

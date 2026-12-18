@@ -455,12 +455,12 @@
             <small>Bu not, Shopier'deki “sipariş notu” alanına yapıştırmanız için hazır tutulur.</small></div>
           <div class="buy-row">
             <div class="qty"><button id="qm" aria-label="Azalt">−</button><input id="qty" type="number" value="1" min="1" aria-label="Adet"><button id="qp" aria-label="Artır">+</button></div>
-            <button class="btn primary" id="addCart">Sepete ekle</button>
+            <button class="btn primary" id="buyNow">Shopier'de satın al</button>
             <button class="fav-big ${state.fav.includes(p.id) ? "on" : ""}" data-fav="${p.id}" aria-label="Favorilere ekle">${heart}</button>
           </div>
-          <button class="btn ghost block" id="buyNow">Hemen satın al</button>
+          <button class="btn ghost block" id="addCart">Listeme ekle</button>
           <div class="secure"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-            Ödeme Shopier'in güvenli ödeme sayfasında alınır: kredi/banka kartı, taksit seçenekleri.</div>
+            <span>Bu site ürün kataloğudur; satın alma ve ödeme <b>Shopier</b> üzerinden yapılır (kredi/banka kartı, taksit).</span></div>
           <div class="acc">
             <details open><summary>Ürün açıklaması</summary><div class="acc-body">${p.description_html}</div></details>
             <details><summary>Teslimat ve kargo</summary><div class="acc-body"><p>Her ürün siparişinize özel işlenir. Dijital önizlemeyi onayladıktan sonra en fazla 14 gün içinde özenle paketlenip <b>ücretsiz kargoyla</b> gönderilir.</p></div></details>
@@ -472,7 +472,7 @@
       <section class="sec" id="yorumlar"></section>
       <section class="sec"><div class="sec-head"><h2>Bunları da beğenebilirsiniz</h2></div>${rail(related2)}</section>
     </div>
-    <div class="mobile-buy"><span class="mp" id="mprice">${tl(p.price)}</span><button class="btn primary" id="addCart2">Sepete ekle</button></div>`;
+    <div class="mobile-buy"><span class="mp" id="mprice">${tl(p.price)}</span><button class="btn primary" id="buyNow2">Shopier'de satın al</button></div>`;
 
     const gallery = () => (st.extra ? [st.extra] : []).concat(base);
     const gthumbs = () => (st.extra ? [st.extra] : []).concat(thumbs);
@@ -561,8 +561,11 @@
       save();
       return true;
     }
-    $("#addCart").onclick = $("#addCart2").onclick = () => { if (add()) toast(`Sepete eklendi <a href="#/sepet">Sepete git</a>`); };
-    $("#buyNow").onclick = () => { if (add()) location.hash = "#/sepet"; };
+    $("#addCart").onclick = () => { if (add()) toast(`Listenize eklendi <a href="#/sepet">Listeme git</a>`); };
+    $("#buyNow").onclick = $("#buyNow2").onclick = () => {
+      if (!validate()) return;
+      payLine({ pid: p.id, vid: st.vid, qty: Math.max(1, +qty.value || 1), note: $("#note").value.trim() });
+    };
   }
 
   /* cart */
@@ -581,12 +584,12 @@
     const lines = state.cart.map((l, i) => ({ ...l, i, p: byId(l.pid) })).filter(l => l.p);
     if (lines.length !== state.cart.length) { state.cart = lines.map(({ pid, vid, qty, note }) => ({ pid, vid, qty, note })); save(); }
     if (!lines.length) {
-      app.innerHTML = `<div class="wrap"><div class="empty"><h2>Sepetiniz boş</h2><p>Nakış tablolarımıza ve kasnaklarımıza göz atın.</p><a class="btn" href="#/k/tum">Alışverişe başla</a></div></div>`;
+      app.innerHTML = `<div class="wrap"><div class="empty"><h2>Listeniz boş</h2><p>Beğendiğiniz ürünleri listenize ekleyin, sonra Shopier'den satın alın.</p><a class="btn" href="#/k/tum">Ürünlere göz atın</a></div></div>`;
       return;
     }
     const total = lines.reduce((a, l) => { const v = variant(l.p, l.vid); return a + (v ? v.price : l.p.price) * l.qty; }, 0);
-    app.innerHTML = `<div class="wrap"><nav class="crumbs"><a href="#/">Anasayfa</a> / <span>Sepetim</span></nav>
-    <div class="cart"><div><h1>Sepetim <span style="font:400 16px var(--sans);color:var(--muted)">(${lines.reduce((a, l) => a + l.qty, 0)} ürün)</span></h1>
+    app.innerHTML = `<div class="wrap"><nav class="crumbs"><a href="#/">Anasayfa</a> / <span>Listem</span></nav>
+    <div class="cart"><div><h1>Listem <span style="font:400 16px var(--sans);color:var(--muted)">(${lines.reduce((a, l) => a + l.qty, 0)} ürün)</span></h1>
       ${lines.map(l => {
         const v = variant(l.p, l.vid), price = v ? v.price : l.p.price;
         return `<div class="line">
@@ -594,7 +597,7 @@
           <div><a class="l-name" href="#/u/${l.p.slug}">${esc(l.p.name)}</a>
             <div class="l-meta">${v ? `${esc(l.p.variant_label || "Seçenek")}: <b>${esc(v.name)}</b> · ` : ""}${tl(price)}</div>
             ${l.note ? `<div class="l-note">${esc(l.note)}</div>` : ""}
-            ${lines.length > 1 ? `<button class="btn ghost pay-one" data-pay="${l.i}">Bu ürünü Shopier'de öde</button>` : ""}
+            ${lines.length > 1 ? `<button class="btn ghost pay-one" data-pay="${l.i}">Bu ürünü Shopier'de satın al</button>` : ""}
           </div>
           <div class="l-right"><div class="l-price">${tl(price * l.qty)}</div>
             <div class="qty"><button data-q="${l.i}" data-d="-1" aria-label="Azalt">−</button><input value="${l.qty}" readonly aria-label="Adet"><button data-q="${l.i}" data-d="1" aria-label="Artır">+</button></div>
@@ -602,16 +605,16 @@
         </div>`;
       }).join("")}
     </div>
-    <aside class="summary"><h2>Sipariş özeti</h2>
+    <aside class="summary"><h2>Seçtikleriniz</h2>
       <div class="row"><span>Ürünler</span><span>${tl(total)}</span></div>
       <div class="row"><span>Kargo</span><span class="free">Ücretsiz</span></div>
-      <div class="row total"><span>Toplam</span><span>${tl(total)}</span></div>
-      ${lines.length === 1 ? `<button class="btn primary block" data-pay="${lines[0].i}" style="margin-top:14px">Güvenli ödemeye geç</button>` : ""}
-      <div class="steps"><b>Ödeme nasıl yapılır?</b><ol>
-        <li>${lines.length === 1 ? "“Güvenli ödemeye geç”e" : "Her ürünün altındaki “Shopier'de öde” düğmesine"} basın; ürün Shopier'de açılır${lines.some(l => l.note) ? " ve notunuz kopyalanır" : ""}.</li>
-        <li>Shopier'de sepetinizdeki seçeneği (ölçü / çerçeve) seçin${lines.some(l => l.note) ? ", notu “sipariş notu”na yapıştırın" : ""}.</li>
-        <li>Kartınızla güvenle ödeyin. Siparişinizden sonra önizleme için size ulaşıyoruz.</li></ol>
-        ${lines.length > 1 ? `<p style="margin:8px 0 0">Ödemeler Shopier'de ürün ürün alınır.</p>` : ""}</div>
+      <div class="row total"><span>Tahmini toplam</span><span>${tl(total)}</span></div>
+      ${lines.length === 1 ? `<button class="btn primary block" data-pay="${lines[0].i}" style="margin-top:14px">Shopier'de satın al</button>` : ""}
+      <div class="steps"><b>Nasıl satın alınır?</b><p style="margin:6px 0 0">Bu liste yalnız size hatırlatma içindir; burada sipariş verilmez. Satın alma ve ödeme Shopier'de yapılır.</p><ol>
+        <li>${lines.length === 1 ? "“Shopier'de satın al”a" : "Her ürünün altındaki “Shopier'de satın al” düğmesine"} basın; ürün Shopier'de açılır${lines.some(l => l.note) ? " ve notunuz kopyalanır" : ""}.</li>
+        <li>Shopier'de listenizdeki seçeneği (ölçü / çerçeve) seçin${lines.some(l => l.note) ? ", notu “sipariş notu”na yapıştırın" : ""}.</li>
+        <li>Siparişi Shopier'de tamamlayıp kartınızla ödeyin. Siparişinizden sonra önizleme için size ulaşıyoruz.</li></ol>
+        ${lines.length > 1 ? `<p style="margin:8px 0 0">Shopier'de her ürün ayrı ayrı satın alınır.</p>` : ""}</div>
       <a class="btn ghost block" href="${IG_DM}" target="_blank" rel="noopener" style="margin-top:12px">Sorunuz mu var? Bize yazın</a>
     </aside></div></div>`;
     $$("[data-q]").forEach(b => b.onclick = () => { const l = state.cart[+b.dataset.q]; l.qty = Math.max(1, l.qty + +b.dataset.d); save(); cart(); });
@@ -634,7 +637,7 @@
     siparis: ["Nasıl sipariş verilir?", `<ol>
       <li><b>Ürünü seçin.</b> Tablolarda çerçeve ölçüsünü ve rengini seçin.</li>
       <li><b>Kişiselleştirme notunuzu yazın.</b> İsim, tarih, yazı, iplik rengi numarası (49 renk), desen değişikliği. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>
-      <li><b>Güvenli ödemeye geçin.</b> Ödeme Shopier'in güvenli ödeme sayfasında alınır. Notunuz otomatik kopyalanır; Shopier'deki “sipariş notu” alanına yapıştırın.</li>
+      <li><b>“Shopier'de satın al”a basın.</b> Ürün Shopier'de açılır; siparişi ve ödemeyi orada tamamlarsınız. Notunuz otomatik kopyalanır; Shopier'deki “sipariş notu” alanına yapıştırın.</li>
       <li><b>Önizlemeyi onaylayın.</b> İşlemeye başlamadan önce dijital önizlemeyi size gönderiyoruz. Aile portresi gibi ürünlerde fotoğrafınızı bu aşamada alıyoruz.</li>
       <li><b>Kargoya verilir.</b> Onayınızdan sonra en fazla 14 gün içinde işlenip ücretsiz kargoyla gönderilir. Onaydan sonra değişiklik yapılamaz.</li></ol>
       <p>Bambaşka bir desen mi istiyorsunuz? <a href="${IG_DM}" target="_blank" rel="noopener"><b>Instagram'dan yazın</b></a>, tasarımı birlikte belirleyelim.</p>`],
@@ -645,7 +648,7 @@
       <details><summary>Kaç iplik rengi var?</summary><p>49 iplik rengimiz var. Ürün görsellerindeki renk kartından numarasını seçip notunuza yazabilirsiniz.</p></details>
       <details><summary>Sipariş ne zaman elime ulaşır?</summary><p>Önizleme onayınızdan sonra en fazla 14 gün içinde kargoya verilir. Kargo ücretsizdir.</p></details>
       <details><summary>İşlemeden önce nasıl görüneceğini görebilir miyim?</summary><p>Evet. Her siparişte işlemeye başlamadan önce dijital önizlemeyi onayınıza sunuyoruz.</p></details>
-      <details><summary>Ödeme nasıl yapılıyor, güvenli mi?</summary><p>Ödemeler Shopier'in güvenli ödeme altyapısıyla alınır; kredi ve banka kartı, taksit seçenekleri vardır. Kart bilgileriniz bu sitede tutulmaz.</p></details>
+      <details><summary>Ödeme nasıl yapılıyor, güvenli mi?</summary><p>Bu site ürün kataloğudur. Satın alma ve ödeme Shopier üzerinden yapılır; kredi ve banka kartı, taksit seçenekleri vardır. Bu sitede sipariş ya da kart bilgisi alınmaz.</p></details>
       <details><summary>İade var mı?</summary><p>Kişiye özel ürünler olduğu için iade alınmaz. Bu yüzden önizlemeyi onayınıza sunuyoruz.</p></details>
     </div>`],
   };
