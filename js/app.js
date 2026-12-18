@@ -150,7 +150,7 @@
     const yilbasi = P.filter(p => p.collections.includes("yilbasi"));
     const tablo = P.filter(p => p.category === "tablo" && !p.collections.includes("yilbasi"));
     const slides = [
-      { cls: "dark", img: "yilbasi", eyebrow: "Yeni koleksiyon", title: "Yılbaşı<br><i>Koleksiyonu</i>", text: "Hello 2027! Geyik, penguen ve elf; ışıklara dolanmış kara kedi, kırmızı arabalı Snoopy, ağaç süsleyen kediler. Yılbaşına yetişmesi için erken sipariş verin.", href: "#/k/yilbasi", cta: "Koleksiyonu keşfet" },
+      { cls: "dark", img: "yilbasi", eyebrow: "Yeni koleksiyon", title: "Yılbaşı<br><i>Koleksiyonu</i>", text: "Hello 2027! Geyik, penguen ve elf; ışıklara dolanmış kara kedi, tepesinde çam ağacı taşıyan kırmızı araba, ağaç süsleyen kediler. Yılbaşına yetişmesi için erken sipariş verin.", href: "#/k/yilbasi", cta: "Koleksiyonu keşfet" },
       { cls: "cream", img: "aile", eyebrow: "Kişiye özel", title: "Ailenizin<br><i>portresi</i>", text: "Fotoğrafınızdan çizilir, en az 8 iplik rengiyle katman katman işlenir. Doğum günü, yıl dönümü, ilk yaş için.", href: "#/u/aile-portresi-nakis-cerceve", cta: "Hemen incele" },
       { cls: "ink", img: "bebek", eyebrow: "Nakış kasnak", title: "İsimli<br><i>kasnaklar</i>", text: "Bebek odası için isim ve doğum tarihli nakış kasnaklar. Yazıyı, rengi, deseni siz seçin.", href: "#/k/bebek", cta: "Kasnaklar" },
       { cls: "cream", img: "ataturk", eyebrow: "Nakış tablo", title: "Atatürk<br><i>portresi</i>", text: "Siyah-altın eskitme çerçevede, ilmek ilmek işlenmiş portre. 13x18 ve 15x21 cm.", href: "#/u/ataturk-portresi-nakis-tablo", cta: "Hemen incele" },
@@ -408,7 +408,7 @@
   }
 
   function categoriesPage() {
-    const items = [["yilbasi", "Yılbaşı Koleksiyonu", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Kişiye Özel Portreler", "aile"], ["bebek", "Bebek", "bebek"], ["tum", "Tüm Ürünler", "kediler"], ["yeni", "Yeni Gelenler", "snoopy"]];
+    const items = [["yilbasi", "Yılbaşı Koleksiyonu", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Kişiye Özel Portreler", "aile"], ["bebek", "Bebek", "bebek"], ["tum", "Tüm Ürünler", "kediler"], ["yeni", "Yeni Gelenler", "kirmizi_araba"]];
     app.innerHTML = `<div class="wrap"><nav class="crumbs"><a href="#/">Anasayfa</a> / <span>Kategoriler</span></nav>
       <div class="list-head"><h1>Kategoriler</h1></div>
       <div class="cat-index">${items.map(([k, l, im]) => `<a class="tile" href="#/k/${k}" style="aspect-ratio:1"><img src="img/h/${im}_s.webp" alt="" loading="lazy"><div class="t-cap"><h3>${l}</h3></div></a>`).join("")}</div></div>`;
