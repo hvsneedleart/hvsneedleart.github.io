@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-17 00:07",
+ "synced_at": "2026-12-18 15:32",
  "categories": [
   {
    "id": "tablo",
@@ -36,6 +36,138 @@
  ],
  "products": [
   {
+   "id": "54398687",
+   "slug": "yilbasi-geyik-penguen-elf-tablo",
+   "name": "Yılbaşı Geyik, Penguen ve Elf Çerçeveli Nakış Tablo - Kişiye Özel",
+   "short": "Yılbaşı Geyik, Penguen ve Elf Tablo",
+   "category": "tablo",
+   "collections": [
+    "yilbasi"
+   ],
+   "order": 1,
+   "price": 1700,
+   "price_max": 2000,
+   "stock": 4,
+   "is_new": true,
+   "variant_label": "Çerçeve",
+   "variants": [
+    {
+     "id": 3634709,
+     "name": "13x18 cm Yeşil Altın",
+     "stock": 2,
+     "price": 1700,
+     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_2298c30a22e291e56124dfa771a748be.webp"
+    },
+    {
+     "id": 3634710,
+     "name": "15x21 cm Yeşil Altın",
+     "stock": 2,
+     "price": 2000,
+     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_a8baf47161a481b096436ead5ab3f00c.webp"
+    }
+   ],
+   "images": [
+    "16_yilbasi_uclu_elf"
+   ],
+   "shopier_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_2f70807c8d00bdcd3850022f7c71ed70.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_2298c30a22e291e56124dfa771a748be.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_0401d4c9bf19b93af6a8a242d1c093df.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_df90754f83d94d8034671c04f5c83e77.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_cee0107ca7540f15059accfdda6ac38e.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_a8baf47161a481b096436ead5ab3f00c.webp"
+   ],
+   "description_html": "<p>Üst üste dizilmiş üç yılbaşı dostu: kırmızı burunlu geyik, Noel şapkalı penguen ve en altta yanaklarını avuçlarına dayamış gülen elf. Hep birlikte \"Hello 2027\" diyorlar.</p>\r\n\r\n<p>Geyiğin boynuzları, penguenin çizgili atkısı, elfin zil uçlu yeşil şapkası keten görünümlü kumaşa ilmek ilmek işlenir; yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Fotoğraftaki tablo örnektir; sizinki siparişinize göre işlenir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• Karakterlere isim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 13x18 cm ya da 15x21 cm çerçeve (nakış, çerçevenin ölçüsüne göre boyutlandırılır)<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.</p>",
+   "shopier_url": "https://www.shopier.com/hvsneedleart/54398687"
+  },
+  {
+   "id": "54398586",
+   "slug": "yilbasi-geyik-penguen-2li-set",
+   "name": "Yılbaşı Geyik ve Penguen 2'li Set Çerçeveli Nakış Tablo - Kişiye Özel",
+   "short": "Yılbaşı Geyik ve Penguen 2'li Set",
+   "category": "tablo",
+   "collections": [
+    "yilbasi"
+   ],
+   "order": 2,
+   "price": 2500,
+   "price_max": 2500,
+   "stock": 2,
+   "is_new": true,
+   "variant_label": null,
+   "variants": [],
+   "images": [
+    "15_yilbasi_geyik_penguen_set"
+   ],
+   "shopier_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_e4a9c5df2220bb7d46d5e4874831ae66.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_63a55d56f1c694311637f1622a4aeb9a.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_58553684eb01874f1927aeb8b2a4a1f5.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_1967782c76345fb963e2693d34bd45c7.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_33508bf320a04fe26349b97c5323a526.webp"
+   ],
+   "description_html": "<p>İkisi bir arada daha güzel: kırmızı burunlu geyik ve Noel şapkalı penguen, ikisi de \"Hello 2027\" diyor.</p>\r\n\r\n<p>Set iki tablodan oluşur:<br>\r\n• Geyik: gri ahşap görünümlü, krem iç çıtalı çerçeve<br>\r\n• Penguen: bakır rengi parlak, krem iç çıtalı çerçeve<br>\r\nTek tek alımda 3.000 TL olan iki tablo, sette 2.500 TL. Fotoğraftaki tablolar örnektir; sizinkiler siparişinize göre işlenir.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıları değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İsim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: Her biri 10x15 cm çerçeve<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.</p>",
+   "shopier_url": "https://www.shopier.com/hvsneedleart/54398586"
+  },
+  {
+   "id": "54398266",
+   "slug": "yilbasi-geyik-tablo",
+   "name": "Yılbaşı Geyik Çerçeveli Nakış Tablo - Kişiye Özel",
+   "short": "Yılbaşı Geyik Tablo",
+   "category": "tablo",
+   "collections": [
+    "yilbasi"
+   ],
+   "order": 3,
+   "price": 1500,
+   "price_max": 1500,
+   "stock": 2,
+   "is_new": true,
+   "variant_label": null,
+   "variants": [],
+   "images": [
+    "13_yilbasi_geyik"
+   ],
+   "shopier_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_bb7a260cee96b9726b29724a8346d958.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_44ab872550c0e5855f60ced9e1901bae.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_aed169b9b4d1f575ea7f405c0096c6f4.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_11bef9c95174254ea9fca4ff0106603e.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_148428f639629886e098cb85de384173.webp"
+   ],
+   "description_html": "<p>Kırmızı burunlu, kırmızı atkılı minik geyik oturmuş, yeni yılı bekliyor: \"Hello 2027\".</p>\r\n\r\n<p>Boynuzlar, kocaman parlak gözler, pembe yanaklar ve kabarık tüyler keten görünümlü kumaşa ilmek ilmek işlenir; gri ahşap görünümlü, krem iç çıtalı çerçevesiyle gönderilir. Fotoğraftaki tablo örnektir; sizinki siparişinize göre işlenir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İsim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 10x15 cm çerçeve<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.<br>\r\nPenguenli tabloyla birlikte almak isterseniz \"2'li Set\" ürünümüze bakın.</p>",
+   "shopier_url": "https://www.shopier.com/hvsneedleart/54398266"
+  },
+  {
+   "id": "54398555",
+   "slug": "yilbasi-penguen-tablo",
+   "name": "Yılbaşı Penguen Çerçeveli Nakış Tablo - Kişiye Özel",
+   "short": "Yılbaşı Penguen Tablo",
+   "category": "tablo",
+   "collections": [
+    "yilbasi"
+   ],
+   "order": 4,
+   "price": 1500,
+   "price_max": 1500,
+   "stock": 2,
+   "is_new": true,
+   "variant_label": null,
+   "variants": [],
+   "images": [
+    "14_yilbasi_penguen"
+   ],
+   "shopier_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_dc921cfe246b4743711e70eefb19996e.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_828d049d2052f433e069b24ea7704ea9.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_1066062b4f2117728a8eed077c989da0.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_d9f4aecd13b398a3cff724f143a24dbc.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_a83a77cbd10eeb726d3172e1f3c3f989.webp"
+   ],
+   "description_html": "<p>Noel şapkasını takmış, çizgili atkısını dolamış neşeli penguen kanadını sallıyor: \"Hello 2027\".</p>\r\n\r\n<p>Kabarık beyaz ponpon, pembe yanaklar, turuncu gaga ve ayaklar keten görünümlü kumaşa ilmek ilmek işlenir; bakır rengi parlak, krem iç çıtalı çerçevesiyle gönderilir. Fotoğraftaki tablo örnektir; sizinki siparişinize göre işlenir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İsim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 10x15 cm çerçeve<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.<br>\r\nGeyikli tabloyla birlikte almak isterseniz \"2'li Set\" ürünümüze bakın.</p>",
+   "shopier_url": "https://www.shopier.com/hvsneedleart/54398555"
+  },
+  {
    "id": "54283903",
    "slug": "yilbasi-isikli-kara-kedi-tablo",
    "name": "Yılbaşı Işıklı Kara Kedi Çerçeveli Nakış Tablo - Kişiye Özel",
@@ -44,7 +176,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 1,
+   "order": 5,
    "price": 1700,
    "price_max": 2000,
    "stock": 4,
@@ -89,7 +221,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 2,
+   "order": 6,
    "price": 1700,
    "price_max": 2000,
    "stock": 4,
@@ -134,7 +266,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 3,
+   "order": 7,
    "price": 1700,
    "price_max": 2000,
    "stock": 4,
@@ -179,7 +311,7 @@
    "collections": [
     "kisiye-ozel"
    ],
-   "order": 4,
+   "order": 8,
    "price": 2000,
    "price_max": 2300,
    "stock": 16,
@@ -270,7 +402,7 @@
    "short": "Atatürk Portresi Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 5,
+   "order": 9,
    "price": 1800,
    "price_max": 2000,
    "stock": 4,
@@ -314,7 +446,7 @@
    "short": "Balonlu Kedi Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 6,
+   "order": 10,
    "price": 1600,
    "price_max": 1800,
    "stock": 15,
@@ -405,7 +537,7 @@
    "short": "Just One More Chapter Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 7,
+   "order": 11,
    "price": 1500,
    "price_max": 1700,
    "stock": 16,
@@ -496,7 +628,7 @@
    "short": "Balonlu Kedi Mor Sweatshirt",
    "category": "sweatshirt",
    "collections": [],
-   "order": 8,
+   "order": 12,
    "price": 2000,
    "price_max": 2000,
    "stock": 4,
@@ -558,7 +690,7 @@
    "short": "Just One More Chapter Mor Sweatshirt",
    "category": "sweatshirt",
    "collections": [],
-   "order": 9,
+   "order": 13,
    "price": 1800,
    "price_max": 1800,
    "stock": 4,
@@ -620,7 +752,7 @@
    "short": "Balonlu Kedi Nakışlı Tişört",
    "category": "tisort",
    "collections": [],
-   "order": 10,
+   "order": 14,
    "price": 1300,
    "price_max": 1300,
    "stock": 4,
@@ -682,7 +814,7 @@
    "short": "Just One More Chapter Tişört",
    "category": "tisort",
    "collections": [],
-   "order": 11,
+   "order": 15,
    "price": 1200,
    "price_max": 1200,
    "stock": 4,
@@ -745,7 +877,7 @@
    "short": "Hello Little One Ördekli Kasnak",
    "category": "bebek",
    "collections": [],
-   "order": 12,
+   "order": 16,
    "price": 1500,
    "price_max": 1500,
    "stock": 2,

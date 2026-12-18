@@ -153,7 +153,7 @@
     const tablo = P.filter(p => p.category === "tablo" && !p.collections.includes("yilbasi"));
     const giyim = P.filter(p => p.category === "sweatshirt" || p.category === "tisort");
     const slides = [
-      { cls: "dark", img: "yilbasi", eyebrow: "Yeni koleksiyon", title: "Yılbaşı<br><i>Koleksiyonu</i>", text: "Hello 2027! Işıklara dolanmış kara kedi, kırmızı arabalı Snoopy, ağaç süsleyen kediler. Yılbaşına yetişmesi için erken sipariş verin.", href: "#/k/yilbasi", cta: "Koleksiyonu keşfet" },
+      { cls: "dark", img: "yilbasi", eyebrow: "Yeni koleksiyon", title: "Yılbaşı<br><i>Koleksiyonu</i>", text: "Hello 2027! Geyik, penguen ve elf; ışıklara dolanmış kara kedi, kırmızı arabalı Snoopy, ağaç süsleyen kediler. Yılbaşına yetişmesi için erken sipariş verin.", href: "#/k/yilbasi", cta: "Koleksiyonu keşfet" },
       { cls: "cream", img: "aile", eyebrow: "Kişiye özel", title: "Ailenizin<br><i>portresi</i>", text: "Fotoğrafınızdan çizilir, en az 8 iplik rengiyle katman katman işlenir. Doğum günü, yıl dönümü, ilk yaş için.", href: "#/u/aile-portresi-nakis-cerceve", cta: "Hemen incele" },
       { cls: "ink", img: "sweatshirt", eyebrow: "Giyim", title: "Nakışlı<br><i>sweatshirt</i>", text: "Mor sweatshirt üzerine renk renk iplikle işlenen tasarımlar. Yazıyı, rengi, deseni siz seçin.", href: "#/k/sweatshirt", cta: "Sweatshirtler" },
       { cls: "cream", img: "ataturk", eyebrow: "Nakış tablo", title: "Atatürk<br><i>portresi</i>", text: "Siyah-altın eskitme çerçevede, ilmek ilmek işlenmiş portre. 13x18 ve 15x21 cm.", href: "#/u/ataturk-portresi-nakis-tablo", cta: "Hemen incele" },
