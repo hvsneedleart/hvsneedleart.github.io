@@ -359,7 +359,7 @@ main{min-height:60vh;outline:0}
   .usp-in{gap:18px 10px}
   .usp-in div{grid-template-columns:32px 1fr}
   .usp-in svg{width:28px;height:28px}
-  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;height:64px;padding-bottom:env(safe-area-inset-bottom);background:#fff;border-top:1px solid var(--line);z-index:70}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;height:64px;padding-bottom:env(safe-area-inset-bottom);background:#fff;border-top:1px solid var(--line);z-index:70}
   .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;font-weight:500;position:relative}
   .tabbar a.on{color:var(--bordo)}
   .tabbar svg{width:23px;height:23px}
@@ -445,3 +445,12 @@ main{min-height:60vh;outline:0}
   .rf-stars svg{width:38px;height:38px}
   .rf-actions .btn{flex:1}
 }
+
+/* gallery mode: story + review call to action on the piece page */
+.story{font-size:15.5px;line-height:1.7;color:#3c3634}
+.story p{margin:0 0 12px}
+.rev-cta{display:flex;flex-direction:column;gap:10px;align-items:center}
+.rev-cta .btn{height:52px}
+.rev-count{font-size:13.5px;color:var(--muted);margin:0}
+.card .c-rate{min-height:20px;margin-top:4px}
+#yorumlar{scroll-margin-top:calc(var(--hh) + 12px)}

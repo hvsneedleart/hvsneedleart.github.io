@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-19 00:59",
+ "synced_at": "2026-12-19 12:25",
  "categories": [
   {
    "id": "tablo",
@@ -35,31 +35,11 @@
     "yilbasi"
    ],
    "order": 1,
-   "price": 1700,
-   "price_max": 2000,
-   "stock": 4,
    "is_new": true,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3634709,
-     "name": "13x18 cm Yeşil Altın",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_2298c30a22e291e56124dfa771a748be.webp"
-    },
-    {
-     "id": 3634710,
-     "name": "15x21 cm Yeşil Altın",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_a8baf47161a481b096436ead5ab3f00c.webp"
-    }
-   ],
    "images": [
     "16_yilbasi_uclu_elf"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_2f70807c8d00bdcd3850022f7c71ed70.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_2298c30a22e291e56124dfa771a748be.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_0401d4c9bf19b93af6a8a242d1c093df.webp",
@@ -67,8 +47,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_cee0107ca7540f15059accfdda6ac38e.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_a8baf47161a481b096436ead5ab3f00c.webp"
    ],
-   "description_html": "<p>Üst üste dizilmiş üç yılbaşı dostu: kırmızı burunlu geyik, Noel şapkalı penguen ve en altta yanaklarını avuçlarına dayamış gülen elf. Hep birlikte \"Hello 2027\" diyorlar.</p>\r\n\r\n<p>Geyiğin boynuzları, penguenin çizgili atkısı, elfin zil uçlu yeşil şapkası keten görünümlü kumaşa ilmek ilmek işlenir; yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Fotoğraftaki tablo örnektir; sizinki siparişinize göre işlenir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• Karakterlere isim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 13x18 cm ya da 15x21 cm çerçeve (nakış, çerçevenin ölçüsüne göre boyutlandırılır)<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54398687"
+   "story_html": "<p>Üst üste dizilmiş üç yılbaşı dostu: kırmızı burunlu geyik, Noel şapkalı penguen ve en altta yanaklarını avuçlarına dayamış gülen elf. Hep birlikte \"Hello 2027\" diyorlar.</p>\n<p>Geyiğin boynuzları, penguenin çizgili atkısı, elfin zil uçlu yeşil şapkası keten görünümlü kumaşa ilmek ilmek işlenir; yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>"
   },
   {
    "id": "54398586",
@@ -80,24 +59,18 @@
     "yilbasi"
    ],
    "order": 2,
-   "price": 2500,
-   "price_max": 2500,
-   "stock": 2,
    "is_new": true,
-   "variant_label": null,
-   "variants": [],
    "images": [
     "15_yilbasi_geyik_penguen_set"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_e4a9c5df2220bb7d46d5e4874831ae66.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_63a55d56f1c694311637f1622a4aeb9a.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_58553684eb01874f1927aeb8b2a4a1f5.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_1967782c76345fb963e2693d34bd45c7.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_33508bf320a04fe26349b97c5323a526.webp"
    ],
-   "description_html": "<p>İkisi bir arada daha güzel: kırmızı burunlu geyik ve Noel şapkalı penguen, ikisi de \"Hello 2027\" diyor.</p>\r\n\r\n<p>Set iki tablodan oluşur:<br>\r\n• Geyik: gri ahşap görünümlü, krem iç çıtalı çerçeve<br>\r\n• Penguen: bakır rengi parlak, krem iç çıtalı çerçeve<br>\r\nTek tek alımda 3.000 TL olan iki tablo, sette 2.500 TL. Fotoğraftaki tablolar örnektir; sizinkiler siparişinize göre işlenir.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıları değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İsim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: Her biri 10x15 cm çerçeve<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54398586"
+   "story_html": "<p>İkisi bir arada daha güzel: kırmızı burunlu geyik ve Noel şapkalı penguen, ikisi de \"Hello 2027\" diyor.</p>"
   },
   {
    "id": "54398266",
@@ -109,24 +82,18 @@
     "yilbasi"
    ],
    "order": 3,
-   "price": 1500,
-   "price_max": 1500,
-   "stock": 2,
    "is_new": true,
-   "variant_label": null,
-   "variants": [],
    "images": [
     "13_yilbasi_geyik"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_bb7a260cee96b9726b29724a8346d958.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_44ab872550c0e5855f60ced9e1901bae.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_aed169b9b4d1f575ea7f405c0096c6f4.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_11bef9c95174254ea9fca4ff0106603e.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_148428f639629886e098cb85de384173.webp"
    ],
-   "description_html": "<p>Kırmızı burunlu, kırmızı atkılı minik geyik oturmuş, yeni yılı bekliyor: \"Hello 2027\".</p>\r\n\r\n<p>Boynuzlar, kocaman parlak gözler, pembe yanaklar ve kabarık tüyler keten görünümlü kumaşa ilmek ilmek işlenir; gri ahşap görünümlü, krem iç çıtalı çerçevesiyle gönderilir. Fotoğraftaki tablo örnektir; sizinki siparişinize göre işlenir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İsim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 10x15 cm çerçeve<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.<br>\r\nPenguenli tabloyla birlikte almak isterseniz \"2'li Set\" ürünümüze bakın.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54398266"
+   "story_html": "<p>Kırmızı burunlu, kırmızı atkılı minik geyik oturmuş, yeni yılı bekliyor: \"Hello 2027\".</p>\n<p>Boynuzlar, kocaman parlak gözler, pembe yanaklar ve kabarık tüyler keten görünümlü kumaşa ilmek ilmek işlenir; gri ahşap görünümlü, krem iç çıtalı çerçevesiyle gönderilir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>"
   },
   {
    "id": "54398555",
@@ -138,24 +105,18 @@
     "yilbasi"
    ],
    "order": 4,
-   "price": 1500,
-   "price_max": 1500,
-   "stock": 2,
    "is_new": true,
-   "variant_label": null,
-   "variants": [],
    "images": [
     "14_yilbasi_penguen"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_dc921cfe246b4743711e70eefb19996e.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_828d049d2052f433e069b24ea7704ea9.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_1066062b4f2117728a8eed077c989da0.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_d9f4aecd13b398a3cff724f143a24dbc.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_a83a77cbd10eeb726d3172e1f3c3f989.webp"
    ],
-   "description_html": "<p>Noel şapkasını takmış, çizgili atkısını dolamış neşeli penguen kanadını sallıyor: \"Hello 2027\".</p>\r\n\r\n<p>Kabarık beyaz ponpon, pembe yanaklar, turuncu gaga ve ayaklar keten görünümlü kumaşa ilmek ilmek işlenir; bakır rengi parlak, krem iç çıtalı çerçevesiyle gönderilir. Fotoğraftaki tablo örnektir; sizinki siparişinize göre işlenir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İsim ekleyebiliriz<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 10x15 cm çerçeve<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.<br>\r\nGeyikli tabloyla birlikte almak isterseniz \"2'li Set\" ürünümüze bakın.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54398555"
+   "story_html": "<p>Noel şapkasını takmış, çizgili atkısını dolamış neşeli penguen kanadını sallıyor: \"Hello 2027\".</p>\n<p>Kabarık beyaz ponpon, pembe yanaklar, turuncu gaga ve ayaklar keten görünümlü kumaşa ilmek ilmek işlenir; bakır rengi parlak, krem iç çıtalı çerçevesiyle gönderilir. Yılbaşı hediyesi ya da masanıza, rafınıza küçük bir yeni yıl köşesi.</p>"
   },
   {
    "id": "54283903",
@@ -167,31 +128,11 @@
     "yilbasi"
    ],
    "order": 5,
-   "price": 1700,
-   "price_max": 2000,
-   "stock": 4,
    "is_new": true,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3634709,
-     "name": "13x18 cm Yeşil Altın",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_2a8c8d23e7273ffa2fdb611417929ae3.webp"
-    },
-    {
-     "id": 3634710,
-     "name": "15x21 cm Yeşil Altın",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_a9d67f5331e02e43af73bef97007c244.webp"
-    }
-   ],
    "images": [
     "12_yilbasi_kedi_isiklar"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_1ce17c07acab51a11913a39e375915c2.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_b7e2b1aadea63dc9cc8481638b3d195d.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_dad382e35aef991bc46b46ad9de24fce.webp",
@@ -199,8 +140,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_2a8c8d23e7273ffa2fdb611417929ae3.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_a9d67f5331e02e43af73bef97007c244.webp"
    ],
-   "description_html": "<p>Ağacı süsleyecektik, ışıkların hepsi onda kaldı. Noel şapkasını takmış, yılbaşı ışıklarına baştan aşağı dolanmış kabarık tüylü kara kedi, patisi havada \"Hello 2027\" diyor.</p>\r\n\r\n<p>Kırmızı, sarı, mavi ve yeşil ampuller tek tek, kocaman sarı gözler ve tüyler beyaz kumaşa ilmek ilmek işlenir; yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Kedi seven birine yılbaşı hediyesi ya da kendi masanıza yeni yıl köşesi.</p>\r\n\r\n<p>Size özel:<br>\r\n• Kedinin rengini kendi kedinize göre değiştirebiliriz<br>\r\n• Kedinizin adını ekleyebiliriz<br>\r\n• Alttaki yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)<br>\r\n• İplik renklerini 49 renk arasından seçebilirsiniz<br>\r\nİsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p>Ölçü: 13x18 cm ya da 15x21 cm çerçeve (nakış, çerçevenin ölçüsüne göre boyutlandırılır)<br>\r\nHazırlık süresi: En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.<br>\r\nİade: Kişiye özel ürünler olduğu için iade alınmaz.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54283903"
+   "story_html": "<p>Ağacı süsleyecektik, ışıkların hepsi onda kaldı. Noel şapkasını takmış, yılbaşı ışıklarına baştan aşağı dolanmış kabarık tüylü kara kedi, patisi havada \"Hello 2027\" diyor.</p>\n<p>Kırmızı, sarı, mavi ve yeşil ampuller tek tek, kocaman sarı gözler ve tüyler beyaz kumaşa ilmek ilmek işlenir; yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Kedi seven birine yılbaşı hediyesi ya da kendi masanıza yeni yıl köşesi.</p>"
   },
   {
    "id": "54216038",
@@ -212,31 +152,11 @@
     "yilbasi"
    ],
    "order": 6,
-   "price": 1700,
-   "price_max": 2000,
-   "stock": 4,
    "is_new": true,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3634709,
-     "name": "13x18 cm Yeşil Altın",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_3037ec920d786f8f918bb952a1ee167d.webp"
-    },
-    {
-     "id": 3634710,
-     "name": "15x21 cm Yeşil Altın",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_255808a8e7c057638afcb56e6f6e2a77.webp"
-    }
-   ],
    "images": [
     "11_yilbasi_kirmizi_araba"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_3037ec920d786f8f918bb952a1ee167d.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_5197b2fb2784fc86ee155e1ffa868fe7.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_241452e81dc86307ba3dd6ed86b410f4.webp",
@@ -244,8 +164,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_5511c0ed22134b3c734c5b7d7dbb0885.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_255808a8e7c057638afcb56e6f6e2a77.webp"
    ],
-   "description_html": "<p>Karla kaplı çam ağacı kırmızı arabanın tepesine bağlandı, ışıklar yandı. İçeride iki yol arkadaşı, yeni yıla doğru yoldalar. Altında kırmızı el yazısıyla “Happy New Year”.</p>\r\n\r\n<p>Beyaz kumaşa ilmek ilmek işlenir, yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Sevdiğiniz birine yılbaşı hediyesi ya da kendi masanıza bir yeni yıl köşesi.</p>\r\n\r\n<p><strong>Bu tasarım size göre değişebilir:</strong></p>\r\n\r\n<ul>\r\n\t<li><strong>Yol arkadaşları:</strong> arabanın içine kendi evcil dostunuzu ya da ailenizi işleyebiliriz</li>\r\n\t<li><strong>Yazı:</strong> “Happy New Year” yerine isim, yıl ya da kendi yeni yıl mesajınız</li>\r\n\t<li><strong>Yazının rengi:</strong> kırmızı yerine istediğiniz renk</li>\r\n\t<li><strong>İplik rengi:</strong> 49 iplik rengimizden seçebilirsiniz (kartela Instagram'da @hvsneedleart, “Renkler”)</li>\r\n</ul>\r\n\r\n<p><strong>Çerçeve</strong></p>\r\n\r\n<p>Yeşil zeminli, altın işlemeli vintage çerçeve; iki ölçüde:</p>\r\n\r\n<ul>\r\n\t<li><strong>13x18 cm:</strong> 1.700 TL</li>\r\n\t<li><strong>15x21 cm:</strong> 2.000 TL</li>\r\n</ul>\r\n\r\n<p>Nakış, seçtiğiniz çerçevenin ölçüsüne göre boyutlandırılır. İki ölçüyü yan yana ürün görsellerinde görebilirsiniz.</p>\r\n\r\n<p><strong>Nasıl sipariş verilir?</strong></p>\r\n\r\n<ol>\r\n\t<li>Çerçeve ölçüsünü seçin (13x18 ya da 15x21 cm).</li>\r\n\t<li>İsteğinizi sipariş notuna yazın: yazı, yazı rengi, iplik rengi numarası. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>\r\n\t<li>İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunarız.</li>\r\n\t<li>Onayınızın ardından ürününüzü işler, özenle paketleyip kargoya veririz. Onaydan sonra değişiklik yapılamaz.</li>\r\n</ol>\r\n\r\n<p><strong>Hazırlık süresi:</strong> en fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>\r\n\r\n<p><em>Her ürün siparişe özel işlenir. Renk tonları ekrana göre, dikiş görünümü kumaşa göre küçük farklar gösterebilir.</em></p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54216038"
+   "story_html": "<p>Karla kaplı çam ağacı kırmızı arabanın tepesine bağlandı, ışıklar yandı. İçeride iki yol arkadaşı, yeni yıla doğru yoldalar. Altında kırmızı el yazısıyla “Happy New Year”.</p>\n<p>Beyaz kumaşa ilmek ilmek işlenir, yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir. Sevdiğiniz birine yılbaşı hediyesi ya da kendi masanıza bir yeni yıl köşesi.</p>"
   },
   {
    "id": "54160125",
@@ -257,31 +176,11 @@
     "yilbasi"
    ],
    "order": 7,
-   "price": 1700,
-   "price_max": 2000,
-   "stock": 4,
    "is_new": true,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3634709,
-     "name": "13x18 cm Yeşil Altın",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_5fba28ef0a019137a76e24656d351a9d.webp"
-    },
-    {
-     "id": 3634710,
-     "name": "15x21 cm Yeşil Altın",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_8acdaa831c4c6e3a7b1800040a0f39e4.webp"
-    }
-   ],
    "images": [
     "10_yilbasi_kediler"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_5fba28ef0a019137a76e24656d351a9d.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_b97b5a94432d0cbc31a6ee8d9bac4f81.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_7306a44043e95134d7e54341a11cacc7.webp",
@@ -289,8 +188,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_4e76a6912d5312131541875cab66ce77.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_8acdaa831c4c6e3a7b1800040a0f39e4.webp"
    ],
-   "description_html": "<p>Yılbaşı ağacını süslemeye \"yardım eden\" 6 kara kedi. Biri yıldızı kapmış, biri dalların arasından bakıyor, ikisi halıda çoktan pes etmiş. Altında el yazısıyla \"happy new year\".</p>\r\n\r\n<p>Yeni yıla özel bu tablo, beyaz kumaşa ilmek ilmek işlenir ve yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir.</p>\r\n\r\n<p><strong>Size özel yılbaşı tasarımı:</strong></p>\r\n\r\n<ul>\r\n\t<li>Yazıyı değiştirebiliriz (isim, yıl ya da kendi yeni yıl mesajınız)</li>\r\n\t<li>Kedi sayısını azaltıp çoğaltabiliriz</li>\r\n\t<li>İplik renklerini 49 renk arasından seçebilirsiniz</li>\r\n\t<li>Kendi kedinizin adını ekleyebiliriz</li>\r\n</ul>\r\n\r\n<p>İsteğinizi sipariş notuna yazın; işlemeden önce dijital önizlemeyi onayınıza sunuyoruz.</p>\r\n\r\n<p><strong>Çerçeve:</strong> yeşil zeminli, altın işlemeli vintage çerçeve; iki ölçüde:</p>\r\n\r\n<ul>\r\n\t<li><strong>13x18 cm:</strong> 1.700 TL</li>\r\n\t<li><strong>15x21 cm:</strong> 2.000 TL</li>\r\n</ul>\r\n\r\n<p>Nakış, seçtiğiniz çerçevenin ölçüsüne göre boyutlandırılır.</p>\r\n\r\n<p><strong>Hazırlık süresi:</strong> En fazla 14 gün. Yılbaşına yetişmesi için siparişinizi erken verin.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54160125"
+   "story_html": "<p>Yılbaşı ağacını süslemeye \"yardım eden\" 6 kara kedi. Biri yıldızı kapmış, biri dalların arasından bakıyor, ikisi halıda çoktan pes etmiş. Altında el yazısıyla \"happy new year\".</p>\n<p>Yeni yıla özel bu tablo, beyaz kumaşa ilmek ilmek işlenir ve yeşil zeminli, altın işlemeli vintage çerçevesiyle gönderilir.</p>"
   },
   {
    "id": "54103167",
@@ -302,73 +200,11 @@
     "kisiye-ozel"
    ],
    "order": 8,
-   "price": 2000,
-   "price_max": 2300,
-   "stock": 16,
    "is_new": false,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3606614,
-     "name": "15x20 cm Pembe",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_09ba7c967b6f0b874694ebb9b44dd8ab.webp"
-    },
-    {
-     "id": 3606616,
-     "name": "15x20 cm Gri",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_7665cbd76bd0e42de529e8e7b5cc4ddf.webp"
-    },
-    {
-     "id": 3606617,
-     "name": "15x20 cm Beyaz",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_ba2e5f11153001904d173bc86be3b793.webp"
-    },
-    {
-     "id": 3606618,
-     "name": "15x20 cm Bej",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_f7267baed18d38548307542147c2fc73.webp"
-    },
-    {
-     "id": 3606620,
-     "name": "20x25 cm Pembe",
-     "stock": 2,
-     "price": 2300,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_44e84da5f7b6320073ddf971bd4d9ba6.webp"
-    },
-    {
-     "id": 3606621,
-     "name": "20x25 cm Mavi",
-     "stock": 2,
-     "price": 2300,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_0a8c535f8c47d6325daccac2d49d2bd1.webp"
-    },
-    {
-     "id": 3606623,
-     "name": "20x25 cm Gri Kahve",
-     "stock": 2,
-     "price": 2300,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_d01b463f2f95f7d30eb0478d0e0d7d66.webp"
-    },
-    {
-     "id": 3606624,
-     "name": "20x25 cm Yeşil",
-     "stock": 2,
-     "price": 2300,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_4a203faa9d8c4db2bb1a49272aadce80.webp"
-    }
-   ],
    "images": [
     "9_aile_tablo"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_8c7117c795b8bb97defa4498d4d94352.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_4fa213324791304b40170e20ae6db776.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_572d8f4b7115e097f481f569a662c9e0.webp",
@@ -382,8 +218,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_d01b463f2f95f7d30eb0478d0e0d7d66.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_4a203faa9d8c4db2bb1a49272aadce80.webp"
    ],
-   "description_html": "<p>Ailenizin portresi beyaz kumaşa ilmek ilmek işlenir; seçtiğiniz çerçeveyle gönderilir. Doğum günü, yıl dönümü ya da bebeğinizin ilk yaşı için evinizde yıllarca kalacak bir hatıra.</p>\r\n\r\n<p><strong>Neden diğer tablolarımızdan farklı?</strong></p>\r\n\r\n<p>Bu tablo çok renkli bir işçiliktir: <strong>en az 8 farklı iplik rengiyle</strong> işlenir. Ten, saç, sakal, kıyafetler, eşarp, balonlar ve yazılar ayrı renklerle, katman katman dikilir. Görseldeki örnek <strong>yaklaşık 58.000 dikiş ve 53 iplik değişiminden</strong> oluşuyor. Fiyatının tek renkli tablolarımızdan yüksek olmasının sebebi bu emek.</p>\r\n\r\n<p><strong>Bu tasarım size göre değişebilir:</strong></p>\r\n\r\n<ul>\r\n\t<li><strong>Yazı:</strong> isim, yaş, tarih ya da kısa bir söz</li>\r\n\t<li><strong>Kişiler:</strong> aile bireylerinin sayısı, saç, sakal, kıyafetler ve renkleri</li>\r\n\t<li><strong>Süslemeler:</strong> balonlar ya da size özel küçük çizimler</li>\r\n\t<li><strong>İplik rengi:</strong> görsellerdeki 49 renkten seçebilirsiniz</li>\r\n</ul>\r\n\r\n<p><strong>Çerçeve ölçüleri ve modelleri</strong></p>\r\n\r\n<ul>\r\n\t<li><strong>15x20 cm:</strong> Pembe, Gri, Beyaz, Bej</li>\r\n\t<li><strong>20x25 cm:</strong> Pembe, Mavi, Gri Kahve, Yeşil</li>\r\n</ul>\r\n\r\n<p>Nakış, seçtiğiniz çerçevenin ölçüsüne göre boyutlandırılır. Bütün modelleri ürün görsellerinde görebilirsiniz.</p>\r\n\r\n<p><strong>Nasıl sipariş verilir?</strong></p>\r\n\r\n<ol>\r\n\t<li>Çerçevenizin ölçüsünü ve rengini seçin.</li>\r\n\t<li>İsteğinizi sipariş notuna yazın: isimler, yaş ya da tarih, kişi sayısı, iplik rengi numarası. Siparişinizden sonra sizinle iletişime geçip fotoğrafınızı alır, çizimi ona göre hazırlarız.</li>\r\n\t<li>İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunarız.</li>\r\n\t<li>Onayınızın ardından ürününüzü işler, özenle paketleyip kargoya veririz. Onaydan sonra değişiklik yapılamaz.</li>\r\n</ol>\r\n\r\n<p><strong>Hazırlık süresi:</strong> en fazla 14 gün.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>\r\n\r\n<p>Her ürün siparişe özel işlenir. Renk tonları ekrana göre, dikiş görünümü kumaşa göre küçük farklar gösterebilir.</p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/54103167"
+   "story_html": "<p>Ailenizin portresi beyaz kumaşa ilmek ilmek işlenir; seçtiğiniz çerçeveyle gönderilir. Doğum günü, yıl dönümü ya da bebeğinizin ilk yaşı için evinizde yıllarca kalacak bir hatıra.</p>"
   },
   {
    "id": "53765440",
@@ -393,31 +228,11 @@
    "category": "tablo",
    "collections": [],
    "order": 9,
-   "price": 1800,
-   "price_max": 2000,
-   "stock": 4,
    "is_new": false,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3632773,
-     "name": "13x18 cm Siyah Altın",
-     "stock": 2,
-     "price": 1800,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_1ea5453f754e5304182fbd762861bce8.webp"
-    },
-    {
-     "id": 3632776,
-     "name": "15x21 cm Siyah Altın",
-     "stock": 2,
-     "price": 2000,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_a439800ebd0b343504d195ca76b994ed.webp"
-    }
-   ],
    "images": [
     "8_ataturk_tablo"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_3cb00a3c2f65fb3013980345e2746c21.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_ce276c88b78d464460e5dbc6e1e9e920.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_bf30a5ae9c0b3b2d7663eff045d6cbba.webp",
@@ -426,8 +241,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_1ea5453f754e5304182fbd762861bce8.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_a439800ebd0b343504d195ca76b994ed.webp"
    ],
-   "description_html": "<p>Atatürk portresi beyaz kumaşa siyah iplikle, ilmek ilmek işlenir; koyu eskitme, altın kenarlı çerçevesiyle gönderilir. Çalışma masanıza, ofisinize ya da bir öğretmene, bir dosta anlamlı bir hediye.</p>\r\n\r\n<p><strong>Bu tasarım size göre değişebilir:</strong></p>\r\n\r\n<ul>\r\n\t<li><strong>Yazı:</strong> portrenin altına isim, tarih ya da sevdiğiniz bir söz</li>\r\n\t<li><strong>İplik rengi:</strong> görsellerdeki 49 renkten seçebilirsiniz</li>\r\n\t<li><strong>Desen:</strong> küçük eklemeler ya da tamamen size özel bir çizim</li>\r\n\t<li><strong>Yerleşim:</strong> yazının ve portrenin konumu</li>\r\n</ul>\r\n\r\n<p><strong>Çerçeve</strong></p>\r\n\r\n<p>Koyu eskitme zeminli, altın kenarlı çerçeve; iki ölçüde:</p>\r\n\r\n<ul>\r\n\t<li><strong>13x18 cm:</strong> 1.800 TL</li>\r\n\t<li><strong>15x21 cm:</strong> 2.000 TL</li>\r\n</ul>\r\n\r\n<p>Nakış, seçtiğiniz çerçevenin ölçüsüne göre boyutlandırılır. İki ölçüyü yan yana ürün görsellerinde görebilirsiniz.</p>\r\n\r\n<p><strong>Nasıl sipariş verilir?</strong></p>\r\n\r\n<ol>\r\n\t<li>Çerçeve ölçüsünü seçin (13x18 ya da 15x21 cm).</li>\r\n\t<li>İsteğinizi sipariş notuna yazın: yazı, tarih, iplik rengi numarası, desen değişikliği. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>\r\n\t<li>İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunarız.</li>\r\n\t<li>Onayınızın ardından ürününüzü işler, özenle paketleyip kargoya veririz. Onaydan sonra değişiklik yapılamaz.</li>\r\n</ol>\r\n\r\n<p><strong>Hazırlık süresi:</strong> en fazla 14 gün.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>\r\n\r\n<p>Bambaşka bir desen mi istiyorsunuz? Sipariş notuna yazın, tasarımı birlikte belirleyelim.</p>\r\n\r\n<p><em>Her ürün siparişe özel işlenir. Renk tonları ekrana göre, dikiş görünümü kumaşa göre küçük farklar gösterebilir.</em></p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/53765440"
+   "story_html": "<p>Atatürk portresi beyaz kumaşa siyah iplikle, ilmek ilmek işlenir; koyu eskitme, altın kenarlı çerçevesiyle gönderilir. Çalışma masanıza, ofisinize ya da bir öğretmene, bir dosta anlamlı bir hediye.</p>"
   },
   {
    "id": "53676536",
@@ -437,73 +251,11 @@
    "category": "tablo",
    "collections": [],
    "order": 10,
-   "price": 1600,
-   "price_max": 1800,
-   "stock": 15,
    "is_new": false,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3606614,
-     "name": "15x20 cm Pembe",
-     "stock": 2,
-     "price": 1600,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_b25e4b402eaad4ece7667e4a36846693.webp"
-    },
-    {
-     "id": 3606616,
-     "name": "15x20 cm Gri",
-     "stock": 2,
-     "price": 1600,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_1a81bf10a764bf99ff39d05b0e8113f9.webp"
-    },
-    {
-     "id": 3606617,
-     "name": "15x20 cm Beyaz",
-     "stock": 2,
-     "price": 1600,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_9293e924d5d6e0cadccc14c0f06190b4.webp"
-    },
-    {
-     "id": 3606618,
-     "name": "15x20 cm Bej",
-     "stock": 2,
-     "price": 1600,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_70ec0caf264758fc685b4ba0df9f3f6d.webp"
-    },
-    {
-     "id": 3606620,
-     "name": "20x25 cm Pembe",
-     "stock": 2,
-     "price": 1800,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_faed8910f16caf0d54a454c64c3d5392.webp"
-    },
-    {
-     "id": 3606621,
-     "name": "20x25 cm Mavi",
-     "stock": 2,
-     "price": 1800,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_16d4625726988cc5688a7dbc49f9392e.webp"
-    },
-    {
-     "id": 3606623,
-     "name": "20x25 cm Gri Kahve",
-     "stock": 1,
-     "price": 1800,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_8b3cfcc9f6212886003e381a1ad0cfb2.webp"
-    },
-    {
-     "id": 3606624,
-     "name": "20x25 cm Yeşil",
-     "stock": 2,
-     "price": 1800,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_8f54ffa11c65fed2f66774da8fc64be3.webp"
-    }
-   ],
    "images": [
     "5_kedi_tablo"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_461a764c4718bd4a55b6f3414b9a7011.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_2c20ed04cc6c0b4b5f0a0afd3c3489a9.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_07ee1aee16121f83e140ffc7bf86df26.webp",
@@ -517,8 +269,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_8b3cfcc9f6212886003e381a1ad0cfb2.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_8f54ffa11c65fed2f66774da8fc64be3.webp"
    ],
-   "description_html": "<p>Kırmızı beresi, siyah gözlüğü ve sarı balonuyla biraz Parisli, biraz umursamaz bir kedi. Krem kumaşa renk renk iplikle işlenir, seçtiğiniz çerçeveyle gönderilir. Masaya ya da rafa koymak için hazırdır.</p>\r\n\r\n<p><strong>Bu tasarım size göre değişir</strong></p>\r\n\r\n<p>Fotoğraftaki tasarım bir örnektir. Dilerseniz aynısını işleriz, dilerseniz isteğinize göre değiştiririz:</p>\r\n\r\n<ul>\r\n\t<li><strong>Yazı:</strong> isim, tarih ya da sevdiğiniz bir söz</li>\r\n\t<li><strong>İplik rengi:</strong> görsellerdeki 49 renkten seçebilirsiniz</li>\r\n\t<li><strong>Desen:</strong> ekleme, çıkarma ya da tamamen size özel bir çizim</li>\r\n\t<li><strong>Yerleşim:</strong> yazının ve desenin konumu</li>\r\n</ul>\r\n\r\n<p><strong>Çerçeve ölçüleri ve modelleri</strong></p>\r\n\r\n<ul>\r\n\t<li><strong>15x20 cm:</strong> Pembe, Gri, Beyaz, Bej</li>\r\n\t<li><strong>20x25 cm:</strong> Pembe, Mavi, Gri Kahve, Yeşil</li>\r\n</ul>\r\n\r\n<p>Nakış, seçtiğiniz çerçevenin ölçüsüne göre boyutlandırılır. Bütün modelleri ürün görsellerinde görebilirsiniz.</p>\r\n\r\n<p><strong>Nasıl sipariş verilir?</strong></p>\r\n\r\n<ol>\r\n\t<li>Çerçevenizin ölçüsünü ve rengini seçin.</li>\r\n\t<li>İsteğinizi sipariş notuna yazın: yazı, tarih, iplik rengi numarası, desen değişikliği. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>\r\n\t<li>İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunarız.</li>\r\n\t<li>Onayınızın ardından ürününüzü işler, özenle paketleyip kargoya veririz. Onaydan sonra değişiklik yapılamaz.</li>\r\n</ol>\r\n\r\n<p><strong>Hazırlık süresi:</strong> en fazla 14 gün.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>\r\n\r\n<p>Bambaşka bir desen mi istiyorsunuz? Sipariş notuna yazın, tasarımı birlikte belirleyelim.</p>\r\n\r\n<p><em>Her ürün siparişe özel işlenir. Renk tonları ekrana göre, dikiş görünümü kumaşa göre küçük farklar gösterebilir.</em></p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/53676536"
+   "story_html": "<p>Kırmızı beresi, siyah gözlüğü ve sarı balonuyla biraz Parisli, biraz umursamaz bir kedi. Krem kumaşa renk renk iplikle işlenir, seçtiğiniz çerçeveyle gönderilir. Masaya ya da rafa koymak için hazırdır.</p>"
   },
   {
    "id": "53676588",
@@ -528,73 +279,11 @@
    "category": "tablo",
    "collections": [],
    "order": 11,
-   "price": 1500,
-   "price_max": 1700,
-   "stock": 16,
    "is_new": false,
-   "variant_label": "Çerçeve",
-   "variants": [
-    {
-     "id": 3606614,
-     "name": "15x20 cm Pembe",
-     "stock": 2,
-     "price": 1500,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_62432e46796135559fa5dd85791684ec.webp"
-    },
-    {
-     "id": 3606616,
-     "name": "15x20 cm Gri",
-     "stock": 2,
-     "price": 1500,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_7c80d7e30df9431b90f7c05befb46508.webp"
-    },
-    {
-     "id": 3606617,
-     "name": "15x20 cm Beyaz",
-     "stock": 2,
-     "price": 1500,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_7736c6315320e6c761985ee83e79ecc7.webp"
-    },
-    {
-     "id": 3606618,
-     "name": "15x20 cm Bej",
-     "stock": 2,
-     "price": 1500,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_b4476e4bc357d026e045df22ceb15543.webp"
-    },
-    {
-     "id": 3606620,
-     "name": "20x25 cm Pembe",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_b95ff913097a553bc1a55538a0ed59d3.webp"
-    },
-    {
-     "id": 3606621,
-     "name": "20x25 cm Mavi",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_ac7c21892dd42713f51ea595f35a3d37.webp"
-    },
-    {
-     "id": 3606623,
-     "name": "20x25 cm Gri Kahve",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_4000a92957c9e4c4caf5f4ad999d91b0.webp"
-    },
-    {
-     "id": 3606624,
-     "name": "20x25 cm Yeşil",
-     "stock": 2,
-     "price": 1700,
-     "image": "https://cdn.shopier.app/pictures_large/hvsneedleart_66221989be93956b386cc08715d8feac.webp"
-    }
-   ],
    "images": [
     "6_kitap_tablo"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_680f570e0ea5807aa335e85142263702.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_b301e7cb9ae8c065c31d737f63a640ac.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_2f19eea2cf1a5c1719e49e8ddf337245.webp",
@@ -608,8 +297,7 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_4000a92957c9e4c4caf5f4ad999d91b0.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_66221989be93956b386cc08715d8feac.webp"
    ],
-   "description_html": "<p>“Sadece bir bölüm daha.” Kitap köşenize, çalışma masanıza ya da kitap seven birine hediye. Sayfalarından çiçekler açan kitap krem kumaşa siyah iplikle işlenir, seçtiğiniz çerçeveyle gönderilir.</p>\r\n\r\n<p><strong>Bu tasarım size göre değişir</strong></p>\r\n\r\n<p>Fotoğraftaki tasarım bir örnektir. Dilerseniz aynısını işleriz, dilerseniz isteğinize göre değiştiririz:</p>\r\n\r\n<ul>\r\n\t<li><strong>Yazı:</strong> isim, tarih ya da sevdiğiniz bir söz</li>\r\n\t<li><strong>İplik rengi:</strong> görsellerdeki 49 renkten seçebilirsiniz</li>\r\n\t<li><strong>Desen:</strong> ekleme, çıkarma ya da tamamen size özel bir çizim</li>\r\n\t<li><strong>Yerleşim:</strong> yazının ve desenin konumu</li>\r\n</ul>\r\n\r\n<p><strong>Çerçeve ölçüleri ve modelleri</strong></p>\r\n\r\n<ul>\r\n\t<li><strong>15x20 cm:</strong> Pembe, Gri, Beyaz, Bej</li>\r\n\t<li><strong>20x25 cm:</strong> Pembe, Mavi, Gri Kahve, Yeşil</li>\r\n</ul>\r\n\r\n<p>Nakış, seçtiğiniz çerçevenin ölçüsüne göre boyutlandırılır. Bütün modelleri ürün görsellerinde görebilirsiniz.</p>\r\n\r\n<p><strong>Nasıl sipariş verilir?</strong></p>\r\n\r\n<ol>\r\n\t<li>Çerçevenizin ölçüsünü ve rengini seçin.</li>\r\n\t<li>İsteğinizi sipariş notuna yazın: yazı, tarih, iplik rengi numarası, desen değişikliği. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>\r\n\t<li>İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunarız.</li>\r\n\t<li>Onayınızın ardından ürününüzü işler, özenle paketleyip kargoya veririz. Onaydan sonra değişiklik yapılamaz.</li>\r\n</ol>\r\n\r\n<p><strong>Hazırlık süresi:</strong> en fazla 14 gün.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>\r\n\r\n<p>Bambaşka bir desen mi istiyorsunuz? Sipariş notuna yazın, tasarımı birlikte belirleyelim.</p>\r\n\r\n<p><em>Her ürün siparişe özel işlenir. Renk tonları ekrana göre, dikiş görünümü kumaşa göre küçük farklar gösterebilir.</em></p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/53676588"
+   "story_html": "<p>“Sadece bir bölüm daha.” Kitap köşenize, çalışma masanıza ya da kitap seven birine hediye. Sayfalarından çiçekler açan kitap krem kumaşa siyah iplikle işlenir, seçtiğiniz çerçeveyle gönderilir.</p>"
   },
   {
    "id": "53676619",
@@ -619,23 +307,17 @@
    "category": "bebek",
    "collections": [],
    "order": 16,
-   "price": 1500,
-   "price_max": 1500,
-   "stock": 2,
    "is_new": false,
-   "variant_label": null,
-   "variants": [],
    "images": [
     "7_ordek_kasnak"
    ],
-   "shopier_images": [
+   "fallback_images": [
     "https://cdn.shopier.app/pictures_large/hvsneedleart_033b6d5aae6f74086d197b2f2afbc923.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_41bcae69ac7b3cb18eb11a6fcb317c07.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_eddd13deb8b608b887a1f4a187eb47fd.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_55aab877d44b7b11f958964c034203ba.webp"
    ],
-   "description_html": "<p>Bebek odası için oval, ahşap görünümlü koyu kasnakta beyaz ördek. “hello little one” yazısı ve doğum tarihiyle krem kumaşa işlenir. Yeni doğan ve hoş geldin bebek hediyesi olarak da güzel bir hatıra.</p>\r\n\r\n<p><strong>Bu tasarım size göre değişir</strong></p>\r\n\r\n<p>Fotoğraftaki tasarım bir örnektir. Dilerseniz aynısını işleriz, dilerseniz isteğinize göre değiştiririz:</p>\r\n\r\n<ul>\r\n\t<li><strong>İsim ve tarih:</strong> bebeğinizin adı ve doğum tarihi</li>\r\n\t<li><strong>Yazı:</strong> “hello little one” yerine dilediğiniz söz</li>\r\n\t<li><strong>İplik rengi:</strong> görsellerdeki 49 renkten seçebilirsiniz</li>\r\n\t<li><strong>Desen:</strong> ördek yerine tavşan, ayıcık ya da istediğiniz bir figür</li>\r\n</ul>\r\n\r\n<p><strong>Nasıl sipariş verilir?</strong></p>\r\n\r\n<ol>\r\n\t<li>İsteğinizi sipariş notuna yazın: yazı, tarih, iplik rengi numarası, desen değişikliği. Değişiklik istemiyorsanız “Aynısı olsun” yazmanız yeterli.</li>\r\n\t<li>İşlemeye başlamadan önce dijital önizlemeyi onayınıza sunarız.</li>\r\n\t<li>Onayınızın ardından ürününüzü işler, özenle paketleyip kargoya veririz. Onaydan sonra değişiklik yapılamaz.</li>\r\n</ol>\r\n\r\n<p><strong>Hazırlık süresi:</strong> en fazla 14 gün.</p>\r\n\r\n<p><strong>İade:</strong> Kişiye özel ürünler olduğu için iade alınmaz.</p>\r\n\r\n<p>Bambaşka bir desen mi istiyorsunuz? Sipariş notuna yazın, tasarımı birlikte belirleyelim.</p>\r\n\r\n<p><em>Her ürün siparişe özel işlenir. Renk tonları ekrana göre, dikiş görünümü kumaşa göre küçük farklar gösterebilir.</em></p>",
-   "shopier_url": "https://www.shopier.com/hvsneedleart/53676619"
+   "story_html": "<p>Bebek odası için oval, ahşap görünümlü koyu kasnakta beyaz ördek. “hello little one” yazısı ve doğum tarihiyle krem kumaşa işlenir. Yeni doğan ve hoş geldin bebek hediyesi olarak da güzel bir hatıra.</p>"
   }
  ]
 }
