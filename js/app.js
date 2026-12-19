@@ -381,7 +381,7 @@
   }
 
   const PAGES = {
-    hakkinda: ["Hakkımızda", `<p class="lead">HV's Needle Art'ta her parça ilmek ilmek, el emeğiyle işlenir. Çerçeveli nakış tablolar, kişiye özel portreler, bebek odası için isimli kasnaklar…</p>
+    hakkinda: ["Hakkımızda", `<p class="lead">HV's Needle Art'ta her parça nakış makinemizde ilmek ilmek işlenir; tasarımdan çerçevelemeye kadar her adımla tek tek ilgileniyoruz. Çerçeveli nakış tablolar, kişiye özel portreler, bebek odası için isimli kasnaklar…</p>
       <p>Tasarımları isim, tarih, kısa bir söz ya da bambaşka bir çizimle kişiye göre hazırlıyoruz. Bu sitede çalışmalarımızı görebilir, size ulaşan parça hakkında yorumunuzu paylaşabilirsiniz.</p>
       <p>Her ilmek bir hikâye.</p>
       <p><a class="btn" href="${IG}" target="_blank" rel="noopener">Instagram'da bizi takip edin</a></p>`],
