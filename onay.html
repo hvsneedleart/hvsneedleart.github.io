@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Yorum Onayı | HV's Needle Art</title>
+<meta name="theme-color" content="#8E2442">
+<meta name="apple-mobile-web-app-title" content="Yorumlar">
+<link rel="icon" href="img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+:root{--bordo:#8E2442;--kahve:#3D2927;--krem:#FEF2E8;--muted:#6f6763;--line:#eadfd6;--ok:#2e7d4f}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--krem);color:var(--kahve);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid #d99aad;outline-offset:2px}
+header{background:var(--bordo);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 14px}
+header div,main,.tabs{max-width:640px;margin:0 auto}
+header div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:19px;margin:0}
+header button{background:none;border:1px solid #ffffff80;border-radius:6px;padding:8px 14px;color:#fff}
+.tabs{display:flex;gap:8px;padding:14px 16px 0}
+.tabs button{flex:1;min-height:44px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:15px}
+.tabs button[aria-pressed=true]{background:var(--kahve);border-color:var(--kahve);color:#fff;font-weight:600}
+main{padding:14px 16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:14px}
+.card.hit{border-color:var(--bordo);box-shadow:0 0 0 2px var(--bordo)}
+.meta{font-size:14px;color:var(--muted)}
+.stars{color:var(--bordo);font-size:20px;letter-spacing:2px}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px;margin:6px 0 8px}
+.reply{border-left:3px solid var(--bordo);padding-left:12px;margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.acts{display:flex;gap:10px;margin-top:16px}
+.acts button{flex:1;min-height:50px;border-radius:8px;border:2px solid var(--bordo);background:#fff;color:var(--bordo);font-weight:600}
+.acts .go{background:var(--bordo);color:#fff}
+.link{background:none;border:0;padding:12px 0 0;color:var(--bordo);text-decoration:underline}
+textarea{width:100%;min-height:96px;margin-top:12px;padding:12px;border:1px solid #cdbfb4;border-radius:8px}
+.busy{opacity:.55;pointer-events:none}
+.empty{text-align:center;color:var(--muted);padding:56px 16px}
+.empty b{display:block;color:var(--kahve);font-size:18px}
+.bar{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:608px;margin:0 auto;background:var(--kahve);
+  color:#fff;border-radius:10px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.bar button{background:none;border:0;color:#fff;font-weight:700;text-decoration:underline;padding:6px;white-space:nowrap}
+</style>
+</head>
+<body>
+<header><div><h1>Yorum onayı</h1><button id="reload">Yenile</button></div></header>
+<div class="tabs" id="tabs" role="group" aria-label="Yorum listesi" hidden></div>
+<main id="main"><p class="empty">Yükleniyor…</p></main>
+<div class="bar" id="bar" role="status" aria-live="polite" hidden><span></span><button hidden>Geri al</button></div>
+<script>
+/* Owner page: approve, reject or answer reviews. The key travels in the # part of the address, so it never reaches the web server;
+   the Apps Script checks it on every request. It stays in the address so a home screen shortcut keeps working. */
+(() => {
+  "use strict";
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const TABS = [["Bekliyor", "Bekleyen"], ["Onaylandı", "Yayında"], ["Reddedildi", "Reddedilen"]];
+  let api = "", key = "", list = [], tab = "Bekliyor", hit = "", editing = "", undo = null, barT;
+
+  function readAddress() {
+    const h = new URLSearchParams(location.hash.slice(1));
+    let saved = "";
+    try { saved = localStorage.getItem("hvs_onay") || ""; } catch { /* private mode */ }
+    key = h.get("k") || saved;
+    try { if (key) localStorage.setItem("hvs_onay", key); } catch { /* private mode */ }
+    const wanted = { id: h.get("id") || "", act: { onay: "Onaylandı", red: "Reddedildi" }[h.get("do")] || "" };
+    if (h.get("id") || h.get("do")) history.replaceState(null, "", location.pathname + "#k=" + key); // a reload must not repeat the action
+    return wanted;
+  }
+
+  async function call(body) {
+    const r = await fetch(api, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ k: key, ...body }) });
+    const j = await r.json();
+    if (!j.ok) throw Object.assign(new Error(j.hata || "İşlem yapılamadı."), { known: true, auth: j.yetki === false });
+    return j;
+  }
+
+  function say(text, back) {
+    clearTimeout(barT);
+    undo = back || null;
+    $("#bar").hidden = false; $("#bar span").textContent = text; $("#bar button").hidden = !back;
+    barT = setTimeout(() => $("#bar").hidden = true, back ? 12000 : 5000);
+  }
+  const problem = e => e.known ? e.message : "Bağlantı kurulamadı. İnternetinizi kontrol edip Yenile'ye dokunun.";
+  const full = (title, text) => { $("#tabs").hidden = true; $("#main").innerHTML = `<p class="empty"><b>${title}</b>${text}</p>`; };
+
+  function card(y) {
+    const b = (d, t, go) => `<button data-set="${d}" class="${go ? "go" : ""}">${t}</button>`;
+    const acts = y.durum === "Bekliyor" ? b("Reddedildi", "Reddet") + b("Onaylandı", "Yayınla", true)
+      : y.durum === "Onaylandı" ? b("Reddedildi", "Yayından kaldır") : b("Onaylandı", "Yayınla", true);
+    const n = Math.max(0, Math.min(5, Math.round(y.puan)));
+    return `<article class="card ${y.id === hit ? "hit" : ""}" data-id="${esc(y.id)}">
+      <div class="meta">${esc(y.urun)}</div>
+      <div class="stars" role="img" aria-label="5 üzerinden ${n}">${"★".repeat(n)}${"☆".repeat(5 - n)}</div>
+      <p class="text">${esc(y.yorum)}</p>
+      <div><b>${esc(y.ad)}</b> <span class="meta">${esc(y.tarih)}</span></div>
+      ${editing === y.id ? `<textarea maxlength="1500" aria-label="Yanıtınız" placeholder="Yanıtınız yorumun altında görünür.">${esc(y.yanit)}</textarea>
+        <div class="acts"><button data-cancel>Vazgeç</button><button data-save class="go">Yanıtı kaydet</button></div>`
+      : `${y.yanit ? `<p class="reply"><b>Yanıtınız</b><br>${esc(y.yanit)}</p>` : ""}
+        <div class="acts">${acts}</div><button class="link" data-edit>${y.yanit ? "Yanıtı düzenle" : "Yanıt yaz"}</button>`}
+    </article>`;
+  }
+
+  function draw() {
+    $("#tabs").hidden = false;
+    $("#tabs").innerHTML = TABS.map(([d, t]) => `<button data-tab="${d}" aria-pressed="${d === tab}">${t} (${list.filter(y => y.durum === d).length})</button>`).join("");
+    const l = list.filter(y => y.durum === tab);
+    $("#main").innerHTML = l.map(card).join("") || `<p class="empty"><b>${tab === "Bekliyor" ? "Bekleyen yorum yok" : "Burada yorum yok"}</b>${tab === "Bekliyor" ? "Yeni yorum gelince e-posta alırsınız." : ""}</p>`;
+  }
+
+  const put = y => { list = list.map(o => o.id === y.id ? y : o); };
+
+  async function setStatus(id, durum, isUndo) {
+    const old = list.find(y => y.id === id);
+    if (!old) return say("Yorum bulunamadı. Tablodan silinmiş olabilir.");
+    if (old.durum === durum) return say(durum === "Onaylandı" ? "Bu yorum zaten yayında." : "Bu yorum zaten yayında değil.");
+    const el = document.querySelector(`[data-id="${CSS.escape(id)}"]`);
+    el?.classList.add("busy");
+    try {
+      put((await call({ islem: "durum", id, durum })).yorum);
+      draw();
+      const t = durum === "Onaylandı" ? "Yorum yayınlandı." : durum === "Reddedildi" ? "Yorum yayınlanmayacak." : "Yorum yeniden bekliyor.";
+      say(isUndo ? "Geri alındı." : t, isUndo ? null : () => setStatus(id, old.durum, true));
+    } catch (e) { el?.classList.remove("busy"); say(problem(e)); }
+  }
+
+  async function load() {
+    const want = readAddress();
+    if (!key) return full("Bağlantı eksik", "Bu sayfayı yeni yorum e-postasındaki düğmeden açın.");
+    try {
+      if (!api) {
+        api = (await (await fetch("data/config.json", { cache: "no-cache" })).json()).reviews_api;
+        if (["localhost", "127.0.0.1"].includes(location.hostname)) { api = localStorage.getItem("hvs_reviews_api") || api; }
+      }
+      list = (await call({ islem: "liste" })).yorumlar;
+    } catch (e) {
+      if (!e.auth) return full("Yorumlar açılamadı", esc(problem(e)));
+      try { localStorage.removeItem("hvs_onay"); } catch { /* private mode */ }
+      return full("Bu bağlantı artık geçerli değil", "En son gelen yorum e-postasındaki düğmeyi kullanın.");
+    }
+    hit = want.id;
+    const y = list.find(o => o.id === want.id);
+    if (y) tab = y.durum;
+    draw();
+    if (want.id && !y) return say("Yorum bulunamadı. Tablodan silinmiş olabilir.");
+    if (y) document.querySelector(".hit")?.scrollIntoView({ block: "center" });
+    if (y && want.act) { tab = want.act; await setStatus(y.id, want.act); }
+  }
+
+  document.addEventListener("click", async ev => {
+    const b = ev.target.closest("button"); if (!b) return;
+    const id = b.closest("[data-id]")?.dataset.id;
+    if (b.id === "reload") { editing = ""; load(); }
+    else if (b.dataset.tab) { tab = b.dataset.tab; editing = hit = ""; draw(); }
+    else if (b.dataset.set) setStatus(id, b.dataset.set);
+    else if ("edit" in b.dataset) { editing = id; draw(); $("textarea")?.focus(); }
+    else if ("cancel" in b.dataset) { editing = ""; draw(); }
+    else if ("save" in b.dataset) {
+      const el = b.closest(".card"), yanit = el.querySelector("textarea").value;
+      el.classList.add("busy");
+      try { put((await call({ islem: "yanit", id, yanit })).yorum); editing = ""; draw(); say(yanit.trim() ? "Yanıt kaydedildi." : "Yanıt kaldırıldı."); }
+      catch (e) { el.classList.remove("busy"); say(problem(e)); }
+    }
+    else if (b.closest("#bar") && undo) { const f = undo; undo = null; f(); }
+  });
+  addEventListener("hashchange", load);
+  load();
+})();
+</script>
+</body>
+</html>
