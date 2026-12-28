@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-19 12:25",
+ "synced_at": "2026-12-28 22:32",
  "categories": [
   {
    "id": "tablo",
@@ -26,6 +26,47 @@
  ],
  "products": [
   {
+   "id": "54794396",
+   "slug": "allah-lafzi-nakis-tablo",
+   "name": "Allah Lafzı Çerçeveli Nakış Tablo - Kişiye Özel",
+   "short": "Allah Lafzı Nakış Tablo",
+   "category": "tablo",
+   "collections": [],
+   "order": 1,
+   "is_new": true,
+   "images": [
+    "18_allah_lafzi"
+   ],
+   "fallback_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_d8f9e7e41aa1794b81934c76cde5241e.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_d5f41846d363efa229e00b691cf2844b.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_e2dee05ff9bd4f51adabdb4e65e0d5b0.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_0921cfb1570759e6a8a3499b160256c4.webp"
+   ],
+   "story_html": "<p>Bir köşede sessizce duran, her bakışta huzur veren bir tablo. Siyah iplikle işlenen Allah lafzına altın renkli hilal, kandil ve zarif çiçekler, koyu yeşil yapraklar eşlik ediyor.</p>\n<p>Nakış, açık renk kumaşa nakış makinesinde ilmek ilmek işlenir ve seçtiğiniz çerçeveyle gönderilir. Yeni ev, nikâh, Ramazan ve bayram için anlamlı bir hediye.</p>"
+  },
+  {
+   "id": "54575968",
+   "slug": "colde-atli-nakis-tablo",
+   "name": "Çölde Atlı Çerçeveli Nakış Tablo - Kişiye Özel",
+   "short": "Çölde Atlı Nakış Tablo",
+   "category": "tablo",
+   "collections": [],
+   "order": 2,
+   "is_new": true,
+   "images": [
+    "17_colde_atli"
+   ],
+   "fallback_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_a8a17eea4e5443499b446d3f026c30df.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_0a587c4a4660009ede381282c856cc3a.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_2630d6aaa5aa5ab7fd28f9633865e67c.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_560d93b8bc84634c4b81f039c6d3e3be.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_be783eea8d0e43f55bf274357416ce71.webp"
+   ],
+   "story_html": "<p>Kızıl kumların üstünde siyah bir at, beyazlar içinde bir yolcu ve ufka uzanan altın sarısı bir şapka. Yanlarında yalnızca küçük bir güneş.</p>\n<p>At, giysi, şapka ve güneş, keten görünümlü kumaşa nakış makinesinde ilmek ilmek işlenir; siyah kenarlı, altın renkli çerçevesiyle gönderilir. Çalışma masanıza, rafınıza ya da yola çıkmayı seven birine sade ve sıcak bir hediye.</p>"
+  },
+  {
    "id": "54398687",
    "slug": "yilbasi-geyik-penguen-elf-tablo",
    "name": "Yılbaşı Geyik, Penguen ve Elf Çerçeveli Nakış Tablo - Kişiye Özel",
@@ -34,7 +75,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 1,
+   "order": 3,
    "is_new": true,
    "images": [
     "16_yilbasi_uclu_elf"
@@ -58,7 +99,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 2,
+   "order": 4,
    "is_new": true,
    "images": [
     "15_yilbasi_geyik_penguen_set"
@@ -81,7 +122,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 3,
+   "order": 5,
    "is_new": true,
    "images": [
     "13_yilbasi_geyik"
@@ -104,7 +145,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 4,
+   "order": 6,
    "is_new": true,
    "images": [
     "14_yilbasi_penguen"
@@ -127,7 +168,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 5,
+   "order": 7,
    "is_new": true,
    "images": [
     "12_yilbasi_kedi_isiklar"
@@ -151,7 +192,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 6,
+   "order": 8,
    "is_new": true,
    "images": [
     "11_yilbasi_kirmizi_araba"
@@ -175,7 +216,7 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 7,
+   "order": 9,
    "is_new": true,
    "images": [
     "10_yilbasi_kediler"
@@ -199,7 +240,7 @@
    "collections": [
     "kisiye-ozel"
    ],
-   "order": 8,
+   "order": 10,
    "is_new": false,
    "images": [
     "9_aile_tablo"
@@ -227,7 +268,7 @@
    "short": "Atatürk Portresi Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 9,
+   "order": 11,
    "is_new": false,
    "images": [
     "8_ataturk_tablo"
@@ -250,7 +291,7 @@
    "short": "Balonlu Kedi Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 10,
+   "order": 12,
    "is_new": false,
    "images": [
     "5_kedi_tablo"
@@ -278,7 +319,7 @@
    "short": "Just One More Chapter Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 11,
+   "order": 13,
    "is_new": false,
    "images": [
     "6_kitap_tablo"
@@ -306,7 +347,7 @@
    "short": "Hello Little One Ördekli Kasnak",
    "category": "bebek",
    "collections": [],
-   "order": 16,
+   "order": 18,
    "is_new": false,
    "images": [
     "7_ordek_kasnak"
