@@ -65,11 +65,12 @@
   const NAV = () => [
     { href: "#/k/yilbasi", label: "Yılbaşı", hot: true },
     { href: "#/k/tablo", label: "Nakış Tablolar" },
+    { href: "#/k/abajur", label: "Abajur" },
     { href: "#/k/bebek", label: "Bebek" },
     { href: "#/k/kisiye-ozel", label: "Kişiye Özel" },
     { href: "#/k/tum", label: "Tüm Çalışmalar" },
   ];
-  const navImg = { yilbasi: "yilbasi", tablo: "tablo", bebek: "bebek", "kisiye-ozel": "aile", tum: "kediler" };
+  const navImg = { yilbasi: "yilbasi", tablo: "tablo", abajur: "abajur", bebek: "bebek", "kisiye-ozel": "aile", tum: "kediler" };
   function buildNav() {
     $("#mainnav").innerHTML = NAV().map(n => `<a href="${n.href}" class="${n.hot ? "hot" : ""}">${n.label}</a>`).join("");
     $("#drawerNav").innerHTML = NAV().map(n => {
@@ -98,7 +99,7 @@
       { cls: "ink", img: "bebek", eyebrow: "Nakış kasnak", title: "İsimli<br><i>kasnaklar</i>", text: "Bebek odası için isim ve doğum tarihli nakış kasnaklar.", href: "#/k/bebek", cta: "Kasnaklar" },
       { cls: "cream", img: "ataturk", eyebrow: "Nakış tablo", title: "Atatürk<br><i>portresi</i>", text: "Siyah-altın eskitme çerçevede, ilmek ilmek işlenmiş portre.", href: "#/u/ataturk-portresi-nakis-tablo", cta: "İncele" },
     ];
-    const rounds = [["yilbasi", "Yılbaşı", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Aile Portresi", "aile"], ["bebek", "Bebek", "bebek"]];
+    const rounds = [["yilbasi", "Yılbaşı", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["abajur", "Abajur", "abajur"], ["kisiye-ozel", "Aile Portresi", "aile"], ["bebek", "Bebek", "bebek"]];
     app.innerHTML = `
     <section class="hero" aria-roledescription="carousel">
       <div class="hero-track">${slides.map(s => `
@@ -315,7 +316,7 @@
   }
 
   function categoriesPage() {
-    const items = [["yilbasi", "Yılbaşı Koleksiyonu", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["kisiye-ozel", "Kişiye Özel Portreler", "aile"], ["bebek", "Bebek", "bebek"], ["tum", "Tüm Çalışmalar", "kediler"], ["yeni", "Yeni Çalışmalar", "kirmizi_araba"]];
+    const items = [["yilbasi", "Yılbaşı Koleksiyonu", "yilbasi"], ["tablo", "Nakış Tablolar", "tablo"], ["abajur", "Abajur", "abajur"], ["kisiye-ozel", "Kişiye Özel Portreler", "aile"], ["bebek", "Bebek", "bebek"], ["tum", "Tüm Çalışmalar", "kediler"], ["yeni", "Yeni Çalışmalar", "kirmizi_araba"]];
     app.innerHTML = `<div class="wrap"><nav class="crumbs"><a href="#/">Anasayfa</a> / <span>Kategoriler</span></nav>
       <div class="list-head"><h1>Kategoriler</h1></div>
       <div class="cat-index">${items.map(([k, l, im]) => `<a class="tile" href="#/k/${k}" style="aspect-ratio:1"><img src="img/h/${im}_s.webp" alt="" loading="lazy"><div class="t-cap"><h3>${l}</h3></div></a>`).join("")}</div></div>`;

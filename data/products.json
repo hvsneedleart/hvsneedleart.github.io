@@ -1,10 +1,15 @@
 {
- "synced_at": "2026-12-28 22:32",
+ "synced_at": "2027-01-02 17:33",
  "categories": [
   {
    "id": "tablo",
    "name": "Nakış Tablolar",
    "tagline": "Çerçeveli, ilmek ilmek işlenmiş tablolar"
+  },
+  {
+   "id": "abajur",
+   "name": "Abajur",
+   "tagline": "Işığı açınca canlanan nakışlar"
   },
   {
    "id": "bebek",
@@ -26,22 +31,43 @@
  ],
  "products": [
   {
+   "id": "54952867",
+   "slug": "lale-karanfil-nakisli-abajur",
+   "name": "Lale ve Karanfil Nakışlı Abajur - Kişiye Özel",
+   "short": "Lale ve Karanfil Nakışlı Abajur",
+   "category": "abajur",
+   "collections": [],
+   "order": 1,
+   "is_new": true,
+   "images": [
+    "19_lale_abajur"
+   ],
+   "fallback_images": [
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_2e2433b5634b02cc3b0fc224a8fb4689.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_75afbd68270d587577c87da1841fda58.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_d9f10c7de807c879715e3d4070f653c4.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_895085380bfc7064d1ee99ecf6191fbd.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_eb0a694cb539d574d2f871a5d6568fa3.webp"
+   ],
+   "story_html": "<p>Gündüz zarif bir nakış, akşam sıcacık bir ışık. Lambayı yaktığınızda koyu yeşil laleler ve bordo karanfiller kumaşın üstünde belirginleşir.</p>\n<p>Çiçekler, keten görünümlü kumaşa nakış makinesinde ilmek ilmek işlenir. Başlığın kenarlarını kahverengi dantel şerit çevreler; altın renkli gövdesi ve yuvarlak ahşap tabanıyla komodine, çalışma masasına ya da okuma köşesine yakışır. Zincirini çekerek açıp kapatırsınız.</p>"
+  },
+  {
    "id": "54794396",
    "slug": "allah-lafzi-nakis-tablo",
    "name": "Allah Lafzı Çerçeveli Nakış Tablo - Kişiye Özel",
    "short": "Allah Lafzı Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 1,
+   "order": 2,
    "is_new": true,
    "images": [
     "18_allah_lafzi"
    ],
    "fallback_images": [
-    "https://cdn.shopier.app/pictures_large/hvsneedleart_d8f9e7e41aa1794b81934c76cde5241e.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_d5f41846d363efa229e00b691cf2844b.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_e2dee05ff9bd4f51adabdb4e65e0d5b0.webp",
-    "https://cdn.shopier.app/pictures_large/hvsneedleart_0921cfb1570759e6a8a3499b160256c4.webp"
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_0921cfb1570759e6a8a3499b160256c4.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_d8f9e7e41aa1794b81934c76cde5241e.webp"
    ],
    "story_html": "<p>Bir köşede sessizce duran, her bakışta huzur veren bir tablo. Siyah iplikle işlenen Allah lafzına altın renkli hilal, kandil ve zarif çiçekler, koyu yeşil yapraklar eşlik ediyor.</p>\n<p>Nakış, açık renk kumaşa nakış makinesinde ilmek ilmek işlenir ve seçtiğiniz çerçeveyle gönderilir. Yeni ev, nikâh, Ramazan ve bayram için anlamlı bir hediye.</p>"
   },
@@ -52,8 +78,8 @@
    "short": "Çölde Atlı Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 2,
-   "is_new": true,
+   "order": 3,
+   "is_new": false,
    "images": [
     "17_colde_atli"
    ],
@@ -75,8 +101,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 3,
-   "is_new": true,
+   "order": 4,
+   "is_new": false,
    "images": [
     "16_yilbasi_uclu_elf"
    ],
@@ -99,8 +125,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 4,
-   "is_new": true,
+   "order": 5,
+   "is_new": false,
    "images": [
     "15_yilbasi_geyik_penguen_set"
    ],
@@ -122,8 +148,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 5,
-   "is_new": true,
+   "order": 6,
+   "is_new": false,
    "images": [
     "13_yilbasi_geyik"
    ],
@@ -145,8 +171,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 6,
-   "is_new": true,
+   "order": 7,
+   "is_new": false,
    "images": [
     "14_yilbasi_penguen"
    ],
@@ -168,8 +194,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 7,
-   "is_new": true,
+   "order": 8,
+   "is_new": false,
    "images": [
     "12_yilbasi_kedi_isiklar"
    ],
@@ -192,8 +218,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 8,
-   "is_new": true,
+   "order": 9,
+   "is_new": false,
    "images": [
     "11_yilbasi_kirmizi_araba"
    ],
@@ -216,8 +242,8 @@
    "collections": [
     "yilbasi"
    ],
-   "order": 9,
-   "is_new": true,
+   "order": 10,
+   "is_new": false,
    "images": [
     "10_yilbasi_kediler"
    ],
@@ -240,7 +266,7 @@
    "collections": [
     "kisiye-ozel"
    ],
-   "order": 10,
+   "order": 11,
    "is_new": false,
    "images": [
     "9_aile_tablo"
@@ -268,7 +294,7 @@
    "short": "Atatürk Portresi Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 11,
+   "order": 12,
    "is_new": false,
    "images": [
     "8_ataturk_tablo"
@@ -279,10 +305,18 @@
     "https://cdn.shopier.app/pictures_large/hvsneedleart_bf30a5ae9c0b3b2d7663eff045d6cbba.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_ef1bd2d6ffc22bb8fd8baa4af993f993.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_6267dcfd32cbaf6c7887704c87624294.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_2bc495a47d00c69dea3ed35de1637fd2.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_7654ec06baf8cfaa1300802b8cec76b9.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_6a2b2703ea7e4ed4aff2653930120258.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_2d2ae1ca814323be68ddfc6998229f57.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_7931c32574fbbe09ab913d22b27ad394.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_4e6a8078cc91551ee72ed40e8aa1f142.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_d7c06dcf1db24b06ea50068f9a13baa4.webp",
+    "https://cdn.shopier.app/pictures_large/hvsneedleart_63e4d722eb1c911e4f695ce2bf792f50.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_1ea5453f754e5304182fbd762861bce8.webp",
     "https://cdn.shopier.app/pictures_large/hvsneedleart_a439800ebd0b343504d195ca76b994ed.webp"
    ],
-   "story_html": "<p>Atatürk portresi beyaz kumaşa siyah iplikle, ilmek ilmek işlenir; koyu eskitme, altın kenarlı çerçevesiyle gönderilir. Çalışma masanıza, ofisinize ya da bir öğretmene, bir dosta anlamlı bir hediye.</p>"
+   "story_html": "<p>Atatürk portresi beyaz kumaşa siyah iplikle, ilmek ilmek işlenir; seçtiğiniz çerçeveyle gönderilir. Çalışma masanıza, ofisinize ya da bir öğretmene, bir dosta anlamlı bir hediye.</p>"
   },
   {
    "id": "53676536",
@@ -291,7 +325,7 @@
    "short": "Balonlu Kedi Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 12,
+   "order": 13,
    "is_new": false,
    "images": [
     "5_kedi_tablo"
@@ -319,7 +353,7 @@
    "short": "Just One More Chapter Nakış Tablo",
    "category": "tablo",
    "collections": [],
-   "order": 13,
+   "order": 14,
    "is_new": false,
    "images": [
     "6_kitap_tablo"
@@ -347,7 +381,7 @@
    "short": "Hello Little One Ördekli Kasnak",
    "category": "bebek",
    "collections": [],
-   "order": 18,
+   "order": 19,
    "is_new": false,
    "images": [
     "7_ordek_kasnak"
